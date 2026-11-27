@@ -128,6 +128,8 @@
         }
     
 section {scroll-margin-top: 100px;} pre {overflow-x:auto;} @media(max-width:640px){header h1{font-size:2.75rem!important;} section h2{font-size:2.25rem!important;} header .gap-x-8{gap:1rem;flex-wrap:wrap;}} @media(prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important;scroll-behavior:auto!important;}}
+
+article[id]{scroll-margin-top:110px;} .tech-tag{color:#a5b4fc;} @media (max-width: 1023px){nav .md\:flex{display:none;} nav #mobile-menu-btn{display:flex;} nav #mobile-menu:not(.hidden){display:block;}}
 </style>
 </head>
 <body class="bg-slate-950 text-slate-200">
@@ -227,41 +229,7 @@ section {scroll-margin-top: 100px;} pre {overflow-x:auto;} @media(max-width:640p
 </div>
 </div>
 <!-- Right: Improved Code Visual -->
-<div class="lg:col-span-5">
-<div class="code-window bg-slate-900 border border-white/10 rounded-3xl overflow-hidden shadow-2xl">
-<!-- Code Header -->
-<div class="px-5 py-3.5 bg-slate-950/70 flex items-center justify-between border-b border-white/10">
-<div class="flex items-center gap-x-2">
-<div class="flex gap-x-1.5">
-<div class="w-3 h-3 rounded-full bg-red-500"></div>
-<div class="w-3 h-3 rounded-full bg-yellow-500"></div>
-<div class="w-3 h-3 rounded-full bg-emerald-500"></div>
-</div>
-<span class="ml-3 text-xs font-mono text-slate-400">DashboardViewModel.kt</span>
-</div>
-<div class="text-[10px] px-2.5 py-px rounded bg-white/5 text-slate-400">Kotlin + Clean Arch</div>
-</div>
-<!-- Improved Code Content -->
-<div class="p-6 font-mono text-sm leading-relaxed bg-[#0f172a]">
-<pre class="text-emerald-300"><code>class DashboardViewModel @Inject constructor(
-    private val repository: MiningRepository
-) : ViewModel() {
-
-    private val _state = MutableStateFlow&lt;UiState&gt;(UiState.Loading)
-    val state: StateFlow&lt;UiState&gt; = _state
-
-    init { loadData() }
-
-    private fun loadData() = viewModelScope.launch {
-        repository.getMiningRecords()
-            .collect { data -&gt; 
-                _state.value = UiState.Success(data) 
-            }
-    }
-}</code></pre>
-</div>
-</div>
-</div>
+<div class="lg:col-span-5 min-w-0"><div class="bg-slate-900 border border-white/10 rounded-3xl p-6 sm:p-8 shadow-xl"><div class="text-indigo-400 text-xs tracking-widest font-semibold mb-3">PORTFOLIO HIGHLIGHTS</div><h2 class="text-3xl font-semibold mb-2">From idea to production</h2><p class="text-slate-400 mb-6">Government platforms, independent products and full-stack mobile development.</p><div class="grid grid-cols-2 gap-3"><a class="rounded-2xl border border-white/10 bg-slate-950/70 p-4 hover:border-indigo-400 transition" href="#hostelmate"><i aria-hidden="true" class="fa-solid fa-building text-xl text-indigo-400 mb-3"></i><h3 class="font-semibold">HostelMate</h3><p class="text-xs text-slate-400 mt-1">Hostel &amp; PG management</p></a><a class="rounded-2xl border border-white/10 bg-slate-950/70 p-4 hover:border-indigo-400 transition" href="#splitmates"><i aria-hidden="true" class="fa-solid fa-wallet text-xl text-indigo-400 mb-3"></i><h3 class="font-semibold">SplitMates</h3><p class="text-xs text-slate-400 mt-1">Group expenses • Upcoming</p></a><a class="rounded-2xl border border-white/10 bg-slate-950/70 p-4 hover:border-indigo-400 transition" href="#chanda-book"><i aria-hidden="true" class="fa-solid fa-book text-xl text-indigo-400 mb-3"></i><h3 class="font-semibold">Chanda Book</h3><p class="text-xs text-slate-400 mt-1">Festival accounting</p></a><a class="rounded-2xl border border-white/10 bg-slate-950/70 p-4 hover:border-indigo-400 transition" href="#ts-e-mining"><i aria-hidden="true" class="fa-solid fa-truck text-xl text-indigo-400 mb-3"></i><h3 class="font-semibold">TS e-Mining</h3><p class="text-xs text-slate-400 mt-1">Government project</p></a></div><a class="inline-flex items-center gap-2 text-indigo-300 font-medium mt-6" href="#apps">Explore all independent apps <i class="fa-solid fa-arrow-right"></i></a><div class="mt-6 pt-5 border-t border-white/10 flex flex-wrap gap-2"><span class="tech-tag">Kotlin</span><span class="tech-tag">Jetpack Compose</span><span class="tech-tag">Flutter</span><span class="tech-tag">Spring Boot</span><span class="tech-tag">PostgreSQL</span><span class="tech-tag">Firebase</span></div></div></div>
 </div>
 </header>
 <!-- ABOUT -->
@@ -380,85 +348,13 @@ section {scroll-margin-top: 100px;} pre {overflow-x:auto;} @media(max-width:640p
 <div class="flex justify-between items-end mb-10">
 <div>
 <div class="text-indigo-400 text-xs tracking-[3px] font-semibold mb-2">SELECTED WORK</div>
-<h2 class="text-5xl font-semibold tracking-tighter">Featured Projects</h2>
+<h2 class="text-5xl font-semibold tracking-tighter">Government Projects</h2>
 </div>
 <div class="text-sm text-slate-400 hidden md:block">Government • Enterprise • High Impact</div>
 </div>
-<div class="grid md:grid-cols-2 lg:grid-cols-3 gap-6">
-<!-- Project 1: TS e-Mining & SBTET TG (Updated) -->
-<div class="project-card group bg-slate-900 border border-white/10 rounded-3xl p-7 flex flex-col modern-card">
-<div class="flex justify-between items-start mb-5">
-<div>
-<div class="font-semibold text-2xl tracking-tight">TS e-Mining &amp; SBTET TG</div>
-<div class="text-emerald-400 text-sm font-medium flex items-center gap-x-1.5 mt-1">
-<i class="fa-solid fa-trophy"></i>
-<span>SKOCH Order of Merit 2024</span>
+<p class="text-slate-400 mb-6">7 government projects · <a class="text-indigo-300 underline" href="#apps">View 9 independent and freelance apps</a></p><div class="grid md:grid-cols-2 lg:grid-cols-3 gap-6"><article class="project-card bg-slate-900 border border-white/10 rounded-3xl p-7 flex flex-col" id="ts-e-mining"><div class="text-xs text-indigo-300 mb-2">Department of Mines and Geology, Telangana</div><h3 class="text-2xl font-semibold mb-3">TS e-Mining</h3><p class="text-slate-300 flex-1">Developed mobile workflows for mining permits, transit pass verification, vehicle number recognition using OCR and online payments. Implemented offline data synchronisation for remote sites. The project received the SKOCH Order of Merit (2024) and Digital Transformation Excellence Award.</p><div class="flex flex-wrap gap-2 mt-5"><span class="tech-tag">Flutter</span><span class="tech-tag">GetX</span><span class="tech-tag">Ktor</span><span class="tech-tag">ML Kit</span><span class="tech-tag">SQLite</span></div></article><article class="project-card bg-slate-900 border border-white/10 rounded-3xl p-7 flex flex-col" id="sbtet-inspection"><div class="text-xs text-indigo-300 mb-2">State Board of Technical Education and Training</div><h3 class="text-2xl font-semibold mb-3">SBTET Inspection</h3><p class="text-slate-300 flex-1">Digitised institutional inspections using OCR, geo-tagging and navigation to institutions.</p><div class="flex flex-wrap gap-2 mt-5"><span class="tech-tag">Flutter</span><span class="tech-tag">GetX</span><span class="tech-tag">ML Kit</span><span class="tech-tag">Google Maps</span></div></article><article class="project-card bg-slate-900 border border-white/10 rounded-3xl p-7 flex flex-col" id="sbtet-tg"><div class="text-xs text-indigo-300 mb-2">Technical education services</div><h3 class="text-2xl font-semibold mb-3">SBTET TG Software Suite</h3><p class="text-slate-300 flex-1">Developed student-facing attendance, syllabus, exam centre locator and push notification modules; introduced shared Kotlin Multiplatform business logic.</p><div class="flex flex-wrap gap-2 mt-5"><span class="tech-tag">Flutter</span><span class="tech-tag">KMP</span><span class="tech-tag">Firebase FCM</span></div></article><article class="project-card bg-slate-900 border border-white/10 rounded-3xl p-7 flex flex-col" id="t-app-folio"><div class="text-xs text-indigo-300 mb-2">Citizen services platform</div><h3 class="text-2xl font-semibold mb-3">T App Folio (MeeSeva)</h3><p class="text-slate-300 flex-1">Contributed to mobile citizen services and maintained backend services, improving API performance and validations.</p><div class="flex flex-wrap gap-2 mt-5"><span class="tech-tag">Spring Boot</span><span class="tech-tag">Ktor</span><span class="tech-tag">REST APIs</span></div></article><article class="project-card bg-slate-900 border border-white/10 rounded-3xl p-7 flex flex-col" id="mpos"><div class="text-xs text-indigo-300 mb-2">Public Distribution System</div><h3 class="text-2xl font-semibold mb-3">mPoS</h3><p class="text-slate-300 flex-1">Implemented Aadhaar-based beneficiary authentication and Bluetooth thermal receipt printing for fair price shop transactions.</p><div class="flex flex-wrap gap-2 mt-5"><span class="tech-tag">Android</span><span class="tech-tag">Java</span><span class="tech-tag">Aadhaar</span><span class="tech-tag">Bluetooth</span></div></article><article class="project-card bg-slate-900 border border-white/10 rounded-3xl p-7 flex flex-col" id="t-ration"><div class="text-xs text-indigo-300 mb-2">Public Distribution System</div><h3 class="text-2xl font-semibold mb-3">T-Ration</h3><p class="text-slate-300 flex-1">Worked on ration commodity verification, barcode scanning, geo-tagging and supply chain monitoring.</p><div class="flex flex-wrap gap-2 mt-5"><span class="tech-tag">Android</span><span class="tech-tag">Java</span><span class="tech-tag">ML Kit</span><span class="tech-tag">Google Maps</span></div></article><article class="project-card bg-slate-900 border border-white/10 rounded-3xl p-7 flex flex-col" id="naa-badi-kosam"><div class="text-xs text-indigo-300 mb-2">School donation platform</div><h3 class="text-2xl font-semibold mb-3">Naa Badi Kosam</h3><p class="text-slate-300 flex-1">Developed school donation workflows backed by Spring Boot and integrated BillDesk and Razorpay payment gateways.</p><div class="flex flex-wrap gap-2 mt-5"><span class="tech-tag">Android</span><span class="tech-tag">Spring Boot</span><span class="tech-tag">BillDesk</span><span class="tech-tag">Razorpay</span></div></article></div>
 </div>
-</div>
-<div class="px-3 py-1 text-xs rounded-2xl bg-emerald-950 text-emerald-400 border border-emerald-900">LIVE</div>
-</div>
-<p class="text-slate-300 flex-1">Architected the complete enterprise mobile software suite for <strong>TS e-Mining</strong> and <strong>SBTET TG</strong> (State Board of Technical Education &amp; Training, Telangana) using Flutter, Jetpack Compose, and Kotlin Multiplatform. Built high-performance cross-platform apps with Clean Architecture, advanced state management, and robust backend integrations.</p>
-<div class="mt-6">
-<div class="flex flex-wrap gap-2 mb-5">
-<span class="tech-tag">Flutter</span>
-<span class="tech-tag">GetX</span>
-<span class="tech-tag">Jetpack Compose</span>
-<span class="tech-tag">KMP</span>
-<span class="tech-tag">Ktor</span>
-<span class="tech-tag">ML Kit</span>
-</div>
-<div class="text-xs text-slate-400">National award-winning dual-purpose government suite (Mining + Technical Education)</div>
-</div>
-</div>
-<!-- Project 2: T AppFolio -->
-<div class="project-card group bg-slate-900 border border-white/10 rounded-3xl p-7 flex flex-col modern-card">
-<div class="flex justify-between items-start mb-5">
-<div>
-<div class="font-semibold text-2xl tracking-tight">T AppFolio (MeeSeva)</div>
-<div class="text-sky-400 text-sm font-medium flex items-center gap-x-1.5 mt-1">
-<i class="fa-solid fa-rocket"></i>
-<span>Citizen services platform</span>
-</div>
-</div>
-</div>
-<p class="text-slate-300 flex-1">Enhanced citizen service delivery platform with modern Kotlin + Flutter hybrid architecture. Focused on performance optimisation, real-time notifications, and seamless cross-platform experience.</p>
-<div class="mt-6">
-<div class="flex flex-wrap gap-2 mb-5">
-<span class="tech-tag">Flutter</span>
-<span class="tech-tag">Kotlin</span>
-<span class="tech-tag">Jetpack Compose</span>
-<span class="tech-tag">Kotlin Coroutines</span>
-<span class="tech-tag">Firebase</span>
-</div>
-<div class="text-xs text-slate-400">Large-scale government citizen services application</div>
-</div>
-</div>
-<!-- Project 3 -->
-<div class="project-card group bg-slate-900 border border-white/10 rounded-3xl p-7 flex flex-col modern-card">
-<div class="flex justify-between items-start mb-5">
-<div>
-<div class="font-semibold text-2xl tracking-tight">mPoS • T-Ration • School Donation</div>
-<div class="text-amber-400 text-sm font-medium flex items-center gap-x-1.5 mt-1">
-<i class="fa-solid fa-globe"></i>
-<span>State-wide Impact</span>
-</div>
-</div>
-</div>
-<p class="text-slate-300 flex-1">Built and maintained multiple mission-critical native Android applications (Java) supporting biometric authentication, Bluetooth printing, real-time logistics tracking, and public distribution systems across the state.</p>
-<div class="mt-6">
-<div class="flex flex-wrap gap-2 mb-5">
-<span class="tech-tag">Native Android</span>
-<span class="tech-tag">Java</span>
-<span class="tech-tag">Google Maps SDK</span>
-<span class="tech-tag">Bluetooth SDK</span>
-<span class="tech-tag">Biometric Auth</span>
-</div>
-<div class="text-xs text-slate-400">Core infrastructure for government distribution &amp; donation systems</div>
-</div>
-</div>
-</div>
-</div>
-</section><section class="max-w-screen-2xl mx-auto px-8 py-16 border-t border-white/10" id="apps"><div class="max-w-screen-xl mx-auto"><div class="text-indigo-400 text-xs tracking-[3px] font-semibold mb-2">ROCKESHTECH &amp; FREELANCE</div><h2 class="text-4xl md:text-5xl font-semibold tracking-tighter mb-4">Independent Apps</h2><p class="text-slate-400 mb-8 max-w-2xl">Applications I have developed independently, from product design to deployment, along with selected freelance work.</p><div class="grid md:grid-cols-2 lg:grid-cols-3 gap-6"><article class="project-card bg-slate-900 border border-white/10 rounded-3xl p-7 flex flex-col"><div class="text-xs text-indigo-300 mb-2">Hostel &amp; PG management</div><h3 class="text-2xl font-semibold mb-3">HostelMate</h3><p class="text-slate-300 flex-1">Rooms, beds, occupancy, resident onboarding, rent revisions, checkout settlements, flexible billing, partial payments and PDF rent receipts.</p><div class="flex flex-wrap gap-2 mt-5"><span class="tech-tag">Kotlin</span><span class="tech-tag">Jetpack Compose</span><span class="tech-tag">Spring Boot</span><span class="tech-tag">PostgreSQL</span></div><div class="flex flex-wrap gap-4 mt-5 text-sm"><a class="text-indigo-300 hover:underline" href="https://play.google.com/store/apps/details?id=com.rockeshtech.hostelmanagement" rel="noopener noreferrer" target="_blank"><i class="fa-brands fa-google-play"></i> Google Play</a></div></article><article class="project-card bg-slate-900 border border-white/10 rounded-3xl p-7 flex flex-col"><div class="text-xs text-indigo-300 mb-2">UPCOMING ANDROID RELEASE</div><h3 class="text-2xl font-semibold mb-3">SplitMates</h3><p class="text-slate-300 flex-1">Item-wise expense splitting for trips, cricket teams and shared households, including selective food and drink expenses, bill OCR, invitations and settlements.</p><div class="flex flex-wrap gap-2 mt-5"><span class="tech-tag">Expense splitting</span><span class="tech-tag">OCR</span><span class="tech-tag">Reports</span></div><div class="flex flex-wrap gap-4 mt-5 text-sm"><a class="text-indigo-300 hover:underline" href="https://play.google.com/store/apps/details?id=com.rockeshtech.splitmates" rel="noopener noreferrer" target="_blank"><i class="fa-brands fa-google-play"></i> Google Play (planned)</a><a class="text-cyan-300 hover:underline" href="https://splitmates.rockeshtech.shop/" rel="noopener noreferrer" target="_blank">Website <i class="fa-solid fa-arrow-up-right-from-square"></i></a></div></article><article class="project-card bg-slate-900 border border-white/10 rounded-3xl p-7 flex flex-col"><div class="text-xs text-indigo-300 mb-2">Voice creation tool</div><h3 class="text-2xl font-semibold mb-3">Voice Forge AI</h3><p class="text-slate-300 flex-1">Multilingual text-to-speech, voice recording, audio effects, speech rate and pitch controls, and saved audio.</p><div class="flex flex-wrap gap-2 mt-5"><span class="tech-tag">Android</span><span class="tech-tag">Text-to-speech</span><span class="tech-tag">Audio</span></div><div class="flex flex-wrap gap-4 mt-5 text-sm"><a class="text-indigo-300 hover:underline" href="https://play.google.com/store/apps/details?id=com.rockeshtech.voiceforgeai" rel="noopener noreferrer" target="_blank"><i class="fa-brands fa-google-play"></i> Google Play</a></div></article><article class="project-card bg-slate-900 border border-white/10 rounded-3xl p-7 flex flex-col"><div class="text-xs text-indigo-300 mb-2">AI prompt discovery</div><h3 class="text-2xl font-semibold mb-3">Prompt World</h3><p class="text-slate-300 flex-1">Discover AI image prompts through organised categories, curated collections, artwork previews, styles and tags.</p><div class="flex flex-wrap gap-2 mt-5"><span class="tech-tag">Android</span><span class="tech-tag">AI prompts</span></div><div class="flex flex-wrap gap-4 mt-5 text-sm"><a class="text-indigo-300 hover:underline" href="https://play.google.com/store/apps/details?id=com.rockesh.promptworld" rel="noopener noreferrer" target="_blank"><i class="fa-brands fa-google-play"></i> Google Play</a></div></article><article class="project-card bg-slate-900 border border-white/10 rounded-3xl p-7 flex flex-col"><div class="text-xs text-indigo-300 mb-2">Festival committee accounting</div><h3 class="text-2xl font-semibold mb-3">Chanda Book</h3><p class="text-slate-300 flex-1">Multi-tenant donations, expenses, sponsor gifts, live auctions, receipts, role-based access and year-wise reports.</p><div class="flex flex-wrap gap-2 mt-5"><span class="tech-tag">Kotlin</span><span class="tech-tag">Compose</span><span class="tech-tag">WebFlux</span><span class="tech-tag">PostgreSQL</span><span class="tech-tag">Firebase</span></div><div class="flex flex-wrap gap-4 mt-5 text-sm"><a class="text-indigo-300 hover:underline" href="https://play.google.com/store/apps/details?id=com.rockeshTech.mandalchandabook" rel="noopener noreferrer" target="_blank"><i class="fa-brands fa-google-play"></i> Google Play</a></div></article><article class="project-card bg-slate-900 border border-white/10 rounded-3xl p-7 flex flex-col"><div class="text-xs text-indigo-300 mb-2">Devotional app</div><h3 class="text-2xl font-semibold mb-3">Telugu Puja Vidhanam</h3><p class="text-slate-300 flex-1">Offline Telugu ritual guides, text-to-speech, devotional music and digital mantra counter. 5,000+ downloads.</p><div class="flex flex-wrap gap-2 mt-5"><span class="tech-tag">Android</span><span class="tech-tag">Offline-first</span><span class="tech-tag">TTS</span></div><div class="flex flex-wrap gap-4 mt-5 text-sm"><a class="text-indigo-300 hover:underline" href="https://play.google.com/store/apps/details?id=com.rockeshtech.VinayakaChavithi.PoojaVidhanam" rel="noopener noreferrer" target="_blank"><i class="fa-brands fa-google-play"></i> Google Play</a></div></article><article class="project-card bg-slate-900 border border-white/10 rounded-3xl p-7 flex flex-col"><div class="text-xs text-indigo-300 mb-2">Creator tool</div><h3 class="text-2xl font-semibold mb-3">Floating Teleprompter</h3><p class="text-slate-300 flex-1">Movable script overlay, HD video recording, adjustable auto-scroll, speech-synchronised scrolling and mirror mode.</p><div class="flex flex-wrap gap-2 mt-5"><span class="tech-tag">Android</span><span class="tech-tag">Camera</span><span class="tech-tag">Overlay</span></div><div class="flex flex-wrap gap-4 mt-5 text-sm"><a class="text-indigo-300 hover:underline" href="https://play.google.com/store/apps/details?id=com.rockeshtech.Teleprompter" rel="noopener noreferrer" target="_blank"><i class="fa-brands fa-google-play"></i> Google Play</a></div></article><article class="project-card bg-slate-900 border border-white/10 rounded-3xl p-7 flex flex-col"><div class="text-xs text-indigo-300 mb-2">Universal remote utility</div><h3 class="text-2xl font-semibold mb-3">Smart IR Remote</h3><p class="text-slate-300 flex-1">Control TVs, ACs and other appliances using built-in Consumer IR hardware. 1,000+ downloads.</p><div class="flex flex-wrap gap-2 mt-5"><span class="tech-tag">Android</span><span class="tech-tag">Consumer IR</span></div><div class="flex flex-wrap gap-4 mt-5 text-sm"></div></article><article class="project-card bg-slate-900 border border-white/10 rounded-3xl p-7 flex flex-col"><div class="text-xs text-indigo-300 mb-2">Freelance client project</div><h3 class="text-2xl font-semibold mb-3">ElectionGenie</h3><p class="text-slate-300 flex-1">Android and iOS election campaign management with voter lists, historical reports, task allocation and field team tracking.</p><div class="flex flex-wrap gap-2 mt-5"><span class="tech-tag">Android</span><span class="tech-tag">iOS</span><span class="tech-tag">Campaign management</span></div><div class="flex flex-wrap gap-4 mt-5 text-sm"><a class="text-indigo-300 hover:underline" href="https://play.google.com/store/apps/details?id=in.election.genie" rel="noopener noreferrer" target="_blank"><i class="fa-brands fa-google-play"></i> Google Play</a></div></article></div></div></section>
+</section><section class="max-w-screen-2xl mx-auto px-8 py-16 border-t border-white/10" id="apps"><div class="max-w-screen-xl mx-auto"><div class="text-indigo-400 text-xs tracking-[3px] font-semibold mb-2">ROCKESHTECH &amp; FREELANCE</div><h2 class="text-4xl md:text-5xl font-semibold tracking-tighter mb-4">Independent &amp; Freelance Apps</h2><p class="text-slate-400 mb-8 max-w-2xl">Applications I have developed independently, from product design to deployment, along with selected freelance work.</p><p class="text-sm text-slate-400 mb-6">8 RockeshTech products and 1 freelance client project.</p><div class="grid md:grid-cols-2 lg:grid-cols-3 gap-6"><article class="project-card bg-slate-900 border border-white/10 rounded-3xl p-7 flex flex-col" id="hostelmate"><div class="text-xs text-indigo-300 mb-2">Hostel &amp; PG management</div><h3 class="text-2xl font-semibold mb-3">HostelMate</h3><p class="text-slate-300 flex-1">Rooms, beds, occupancy, resident onboarding, rent revisions, checkout settlements, flexible billing, partial payments and PDF rent receipts.</p><div class="flex flex-wrap gap-2 mt-5"><span class="tech-tag">Kotlin</span><span class="tech-tag">Jetpack Compose</span><span class="tech-tag">Spring Boot</span><span class="tech-tag">PostgreSQL</span></div><div class="flex flex-wrap gap-4 mt-5 text-sm"><a class="text-indigo-300 hover:underline" href="https://play.google.com/store/apps/details?id=com.rockeshtech.hostelmanagement" rel="noopener noreferrer" target="_blank"><i class="fa-brands fa-google-play"></i> Google Play</a></div></article><article class="project-card bg-slate-900 border border-white/10 rounded-3xl p-7 flex flex-col" id="splitmates"><div class="text-xs text-indigo-300 mb-2">UPCOMING ANDROID RELEASE</div><h3 class="text-2xl font-semibold mb-3">SplitMates</h3><p class="text-slate-300 flex-1">Item-wise expense splitting for trips, cricket teams and shared households, including selective food and drink expenses, bill OCR, invitations and settlements.</p><div class="flex flex-wrap gap-2 mt-5"><span class="tech-tag">Expense splitting</span><span class="tech-tag">OCR</span><span class="tech-tag">Reports</span></div><div class="flex flex-wrap gap-4 mt-5 text-sm"><a class="text-indigo-300 hover:underline" href="https://play.google.com/store/apps/details?id=com.rockeshtech.splitmates" rel="noopener noreferrer" target="_blank"><i class="fa-brands fa-google-play"></i> Google Play (planned)</a><a class="text-cyan-300 hover:underline" href="https://splitmates.rockeshtech.shop/" rel="noopener noreferrer" target="_blank">Website <i class="fa-solid fa-arrow-up-right-from-square"></i></a></div></article><article class="project-card bg-slate-900 border border-white/10 rounded-3xl p-7 flex flex-col" id="voice-forge-ai"><div class="text-xs text-indigo-300 mb-2">Voice creation tool</div><h3 class="text-2xl font-semibold mb-3">Voice Forge AI</h3><p class="text-slate-300 flex-1">Multilingual text-to-speech, voice recording, audio effects, speech rate and pitch controls, and saved audio.</p><div class="flex flex-wrap gap-2 mt-5"><span class="tech-tag">Android</span><span class="tech-tag">Text-to-speech</span><span class="tech-tag">Audio</span></div><div class="flex flex-wrap gap-4 mt-5 text-sm"><a class="text-indigo-300 hover:underline" href="https://play.google.com/store/apps/details?id=com.rockeshtech.voiceforgeai" rel="noopener noreferrer" target="_blank"><i class="fa-brands fa-google-play"></i> Google Play</a></div></article><article class="project-card bg-slate-900 border border-white/10 rounded-3xl p-7 flex flex-col" id="prompt-world"><div class="text-xs text-indigo-300 mb-2">AI prompt discovery</div><h3 class="text-2xl font-semibold mb-3">Prompt World</h3><p class="text-slate-300 flex-1">Discover AI image prompts through organised categories, curated collections, artwork previews, styles and tags.</p><div class="flex flex-wrap gap-2 mt-5"><span class="tech-tag">Android</span><span class="tech-tag">AI prompts</span></div><div class="flex flex-wrap gap-4 mt-5 text-sm"><a class="text-indigo-300 hover:underline" href="https://play.google.com/store/apps/details?id=com.rockesh.promptworld" rel="noopener noreferrer" target="_blank"><i class="fa-brands fa-google-play"></i> Google Play</a></div></article><article class="project-card bg-slate-900 border border-white/10 rounded-3xl p-7 flex flex-col" id="chanda-book"><div class="text-xs text-indigo-300 mb-2">Festival committee accounting</div><h3 class="text-2xl font-semibold mb-3">Chanda Book</h3><p class="text-slate-300 flex-1">Multi-tenant donations, expenses, sponsor gifts, live auctions, receipts, role-based access and year-wise reports.</p><div class="flex flex-wrap gap-2 mt-5"><span class="tech-tag">Kotlin</span><span class="tech-tag">Compose</span><span class="tech-tag">WebFlux</span><span class="tech-tag">PostgreSQL</span><span class="tech-tag">Firebase</span></div><div class="flex flex-wrap gap-4 mt-5 text-sm"><a class="text-indigo-300 hover:underline" href="https://play.google.com/store/apps/details?id=com.rockeshTech.mandalchandabook" rel="noopener noreferrer" target="_blank"><i class="fa-brands fa-google-play"></i> Google Play</a></div></article><article class="project-card bg-slate-900 border border-white/10 rounded-3xl p-7 flex flex-col" id="telugu-puja-vidhanam"><div class="text-xs text-indigo-300 mb-2">Devotional app</div><h3 class="text-2xl font-semibold mb-3">Telugu Puja Vidhanam</h3><p class="text-slate-300 flex-1">Offline Telugu ritual guides, text-to-speech, devotional music and digital mantra counter. 5,000+ downloads.</p><div class="flex flex-wrap gap-2 mt-5"><span class="tech-tag">Android</span><span class="tech-tag">Offline-first</span><span class="tech-tag">TTS</span></div><div class="flex flex-wrap gap-4 mt-5 text-sm"><a class="text-indigo-300 hover:underline" href="https://play.google.com/store/apps/details?id=com.rockeshtech.VinayakaChavithi.PoojaVidhanam" rel="noopener noreferrer" target="_blank"><i class="fa-brands fa-google-play"></i> Google Play</a></div></article><article class="project-card bg-slate-900 border border-white/10 rounded-3xl p-7 flex flex-col" id="floating-teleprompter"><div class="text-xs text-indigo-300 mb-2">Creator tool</div><h3 class="text-2xl font-semibold mb-3">Floating Teleprompter</h3><p class="text-slate-300 flex-1">Movable script overlay, HD video recording, adjustable auto-scroll, speech-synchronised scrolling and mirror mode.</p><div class="flex flex-wrap gap-2 mt-5"><span class="tech-tag">Android</span><span class="tech-tag">Camera</span><span class="tech-tag">Overlay</span></div><div class="flex flex-wrap gap-4 mt-5 text-sm"><a class="text-indigo-300 hover:underline" href="https://play.google.com/store/apps/details?id=com.rockeshtech.Teleprompter" rel="noopener noreferrer" target="_blank"><i class="fa-brands fa-google-play"></i> Google Play</a></div></article><article class="project-card bg-slate-900 border border-white/10 rounded-3xl p-7 flex flex-col" id="smart-ir-remote"><div class="text-xs text-indigo-300 mb-2">Universal remote utility</div><h3 class="text-2xl font-semibold mb-3">Smart IR Remote</h3><p class="text-slate-300 flex-1">Control TVs, ACs and other appliances using built-in Consumer IR hardware. 1,000+ downloads.</p><div class="flex flex-wrap gap-2 mt-5"><span class="tech-tag">Android</span><span class="tech-tag">Consumer IR</span></div><div class="flex flex-wrap gap-4 mt-5 text-sm"></div></article><article class="project-card bg-slate-900 border border-white/10 rounded-3xl p-7 flex flex-col" id="electiongenie"><div class="text-xs text-indigo-300 mb-2">Freelance client project</div><h3 class="text-2xl font-semibold mb-3">ElectionGenie</h3><p class="text-slate-300 flex-1">Android and iOS election campaign management with voter lists, historical reports, task allocation and field team tracking.</p><div class="flex flex-wrap gap-2 mt-5"><span class="tech-tag">Android</span><span class="tech-tag">iOS</span><span class="tech-tag">Campaign management</span></div><div class="flex flex-wrap gap-4 mt-5 text-sm"><a class="text-indigo-300 hover:underline" href="https://play.google.com/store/apps/details?id=in.election.genie" rel="noopener noreferrer" target="_blank"><i class="fa-brands fa-google-play"></i> Google Play</a></div></article></div></div></section>
 <!-- SKILLS -->
 <section class="max-w-screen-2xl mx-auto px-8 py-16 border-t border-white/10 bg-slate-900/60" id="skills">
 <div class="max-w-screen-xl mx-auto">
@@ -697,18 +593,7 @@ section {scroll-margin-top: 100px;} pre {overflow-x:auto;} @media(max-width:640p
             initMobileMenu();
             initSmoothScroll();
             
-            const cards = document.querySelectorAll('.modern-card, .project-card');
-            cards.forEach((card, index) => {
-                card.style.opacity = '0';
-                card.style.transform = 'translateY(20px)';
-                setTimeout(() => {
-                    card.style.transition = 'all 0.5s cubic-bezier(0.34, 1.56, 0.64, 1)';
-                    card.style.transitionDelay = (index * 80) + 'ms';
-                    card.style.opacity = '1';
-                    card.style.transform = 'translateY(0)';
-                }, 300);
-            });
-        }
+            }
 
         window.onload = init;
     </script>
