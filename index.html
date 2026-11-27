@@ -1,12 +1,18 @@
 <!DOCTYPE html>
-<html lang="en">
+
+<html lang="en-IN">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Rakesh Raparthi • Senior Mobile Engineer</title>
-    <script src="https://cdn.tailwindcss.com"></script>
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
-    <style>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Rakesh Raparthi | Senior Mobile Developer | Android, Flutter &amp; Kotlin</title>
+<meta content="Senior Mobile Developer with 9+ years of experience in Android, Kotlin, Flutter, Jetpack Compose, Spring Boot and e-governance applications. Explore independent RockeshTech apps and professional projects." name="description"/>
+<link href="https://r0ckesh.github.io/Rakesh-Raparthi-Portfolio/" rel="canonical"/>
+<meta content="Rakesh Raparthi | Senior Mobile Developer" property="og:title"/>
+<meta content="Android, Flutter, Kotlin Multiplatform, backend development and independent Android apps." property="og:description"/>
+<meta content="website" property="og:type"/>
+<script src="https://cdn.tailwindcss.com"></script>
+<link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" rel="stylesheet"/>
+<style>
         @import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&amp;family=Space+Grotesk:wght@500;600&amp;display=swap');
         
         :root {
@@ -14,7 +20,7 @@
         }
         
         body {
-            font-family: 'Inter', system_ui, sans-serif;
+            font-family: 'Inter', system-ui, sans-serif;
         }
         
         .font-display {
@@ -120,141 +126,123 @@
         .code-window {
             box-shadow: 0 25px 50px -12px rgb(0 0 0 / 0.4);
         }
-    </style>
+    
+section {scroll-margin-top: 100px;} pre {overflow-x:auto;} @media(max-width:640px){header h1{font-size:2.75rem!important;} section h2{font-size:2.25rem!important;} header .gap-x-8{gap:1rem;flex-wrap:wrap;}} @media(prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important;scroll-behavior:auto!important;}}
+</style>
 </head>
 <body class="bg-slate-950 text-slate-200">
-    <!-- NAVBAR -->
-    <nav id="navbar" class="sticky top-0 z-50 transition-all duration-300 bg-slate-950/80 backdrop-blur-xl border-b border-white/10">
-        <div class="max-w-screen-2xl mx-auto">
-            <div class="px-8 py-5 flex items-center justify-between">
-                <!-- Logo -->
-                <div class="flex items-center gap-x-3">
-                    <div class="w-9 h-9 rounded-2xl bg-gradient-to-br from-indigo-500 to-cyan-400 flex items-center justify-center">
-                        <span class="text-white font-bold text-xl tracking-tighter">RR</span>
-                    </div>
-                    <div>
-                        <div class="font-semibold text-xl tracking-tight">Rakesh Raparthi</div>
-                        <div class="text-[10px] text-slate-500 -mt-1">SENIOR MOBILE ENGINEER</div>
-                    </div>
-                </div>
-
-                <!-- Desktop Navigation -->
-                <div class="hidden md:flex items-center gap-x-8 text-sm">
-                    <a href="#about" class="nav-link hover:text-indigo-400 transition-colors">About</a>
-                    <a href="#experience" class="nav-link hover:text-indigo-400 transition-colors">Experience</a>
-                    <a href="#projects" class="nav-link hover:text-indigo-400 transition-colors">Projects</a>
-                    <a href="#skills" class="nav-link hover:text-indigo-400 transition-colors">Skills</a>
-                    <a href="#awards" class="nav-link hover:text-indigo-400 transition-colors">Awards</a>
-                </div>
-
-                <div class="hidden md:flex items-center gap-x-3">
-                    <a href="#contact" 
-                       class="px-5 py-2.5 text-sm font-medium rounded-3xl border border-white/20 hover:bg-white/5 transition-all flex items-center gap-x-2">
-                        <i class="fa-solid fa-envelope text-xs"></i>
-                        <span>Contact</span>
-                    </a>
-                    <a href="Resume.pdf" download
-                       class="px-5 py-2.5 text-sm font-semibold rounded-3xl bg-white text-slate-950 hover:bg-slate-100 transition-all flex items-center gap-x-2">
-                        <i class="fa-solid fa-download text-xs"></i>
-                        <span>Resume</span>
-                    </a>
-                </div>
-
-                <!-- Mobile Menu Button -->
-                <button id="mobile-menu-btn"
-                        class="md:hidden w-10 h-10 flex items-center justify-center text-slate-400 hover:text-white transition-colors"
-                        aria-label="Toggle menu">
-                    <i class="fa-solid fa-bars text-xl"></i>
-                </button>
-            </div>
-        </div>
-
-        <!-- Mobile Menu -->
-        <div id="mobile-menu" class="hidden md:hidden border-t border-white/10 bg-slate-900">
-            <div class="px-6 py-6 flex flex-col gap-y-4 text-sm">
-                <a href="#about" class="mobile-nav-link py-2">About</a>
-                <a href="#experience" class="mobile-nav-link py-2">Experience</a>
-                <a href="#projects" class="mobile-nav-link py-2">Projects</a>
-                <a href="#skills" class="mobile-nav-link py-2">Skills</a>
-                <a href="#awards" class="mobile-nav-link py-2">Awards</a>
-                <div class="pt-4 border-t border-white/10 flex flex-col gap-y-3">
-                    <a href="#contact" class="py-2.5 px-4 rounded-3xl border border-white/20 text-center">Contact Me</a>
-                    <a href="Resume.pdf" download class="py-2.5 px-4 rounded-3xl bg-white text-slate-950 text-center font-semibold">Download Resume</a>
-                </div>
-            </div>
-        </div>
-    </nav>
-
-    <!-- HERO -->
-    <header class="max-w-screen-2xl mx-auto pt-16 pb-12 px-8">
-        <div class="grid lg:grid-cols-12 gap-12 items-center">
-            <!-- Left Content -->
-            <div class="lg:col-span-7 max-w-2xl">
-                <div class="inline-flex items-center gap-x-2 px-4 py-1.5 rounded-3xl bg-indigo-950/60 border border-indigo-500/30 mb-6">
-                    <div class="w-2 h-2 bg-emerald-400 rounded-full animate-pulse"></div>
-                    <span class="text-emerald-400 text-sm font-medium tracking-wider">AVAILABLE FOR OPPORTUNITIES</span>
-                </div>
-
-                <h1 class="text-6xl lg:text-7xl font-semibold tracking-tighter leading-none mb-6">
-                    Building<br>
-                    <span class="gradient-text">high-impact</span><br>
-                    mobile ecosystems.
+<!-- NAVBAR -->
+<nav class="sticky top-0 z-50 transition-all duration-300 bg-slate-950/80 backdrop-blur-xl border-b border-white/10" id="navbar">
+<div class="max-w-screen-2xl mx-auto">
+<div class="px-8 py-5 flex items-center justify-between">
+<!-- Logo -->
+<div class="flex items-center gap-x-3">
+<div class="w-9 h-9 rounded-2xl bg-gradient-to-br from-indigo-500 to-cyan-400 flex items-center justify-center">
+<span class="text-white font-bold text-xl tracking-tighter">RR</span>
+</div>
+<div>
+<div class="font-semibold text-xl tracking-tight">Rakesh Raparthi</div>
+<div class="text-[10px] text-slate-500 -mt-1">SENIOR MOBILE DEVELOPER</div>
+</div>
+</div>
+<!-- Desktop Navigation -->
+<div class="hidden md:flex items-center gap-x-8 text-sm">
+<a class="nav-link hover:text-indigo-400 transition-colors" href="#about">About</a>
+<a class="nav-link hover:text-indigo-400 transition-colors" href="#experience">Experience</a>
+<a class="nav-link hover:text-indigo-400 transition-colors" href="#projects">Projects</a><a class="nav-link hover:text-indigo-400 transition-colors" href="#apps">Apps</a>
+<a class="nav-link hover:text-indigo-400 transition-colors" href="#skills">Skills</a>
+<a class="nav-link hover:text-indigo-400 transition-colors" href="#awards">Awards</a>
+</div>
+<div class="hidden md:flex items-center gap-x-3">
+<a class="px-5 py-2.5 text-sm font-medium rounded-3xl border border-white/20 hover:bg-white/5 transition-all flex items-center gap-x-2" href="#contact">
+<i class="fa-solid fa-envelope text-xs"></i>
+<span>Contact</span>
+</a>
+<a class="px-5 py-2.5 text-sm font-semibold rounded-3xl bg-white text-slate-950 hover:bg-slate-100 transition-all flex items-center gap-x-2" download="" href="Resume.pdf">
+<i class="fa-solid fa-download text-xs"></i>
+<span>Resume</span>
+</a>
+</div>
+<!-- Mobile Menu Button -->
+<button aria-label="Toggle menu" class="md:hidden w-10 h-10 flex items-center justify-center text-slate-400 hover:text-white transition-colors" id="mobile-menu-btn">
+<i class="fa-solid fa-bars text-xl"></i>
+</button>
+</div>
+</div>
+<!-- Mobile Menu -->
+<div class="hidden md:hidden border-t border-white/10 bg-slate-900" id="mobile-menu">
+<div class="px-6 py-6 flex flex-col gap-y-4 text-sm">
+<a class="mobile-nav-link py-2" href="#about">About</a>
+<a class="mobile-nav-link py-2" href="#experience">Experience</a>
+<a class="mobile-nav-link py-2" href="#projects">Projects</a><a class="mobile-nav-link py-2" href="#apps">Apps</a>
+<a class="mobile-nav-link py-2" href="#skills">Skills</a>
+<a class="mobile-nav-link py-2" href="#awards">Awards</a>
+<div class="pt-4 border-t border-white/10 flex flex-col gap-y-3">
+<a class="py-2.5 px-4 rounded-3xl border border-white/20 text-center" href="#contact">Contact Me</a>
+<a class="py-2.5 px-4 rounded-3xl bg-white text-slate-950 text-center font-semibold" download="" href="Resume.pdf">Download Resume</a>
+</div>
+</div>
+</div>
+</nav>
+<!-- HERO -->
+<header class="max-w-screen-2xl mx-auto pt-16 pb-12 px-8">
+<div class="grid lg:grid-cols-12 gap-12 items-center">
+<!-- Left Content -->
+<div class="lg:col-span-7 max-w-2xl">
+<div class="inline-flex items-center gap-x-2 px-4 py-1.5 rounded-3xl bg-indigo-950/60 border border-indigo-500/30 mb-6">
+<div class="w-2 h-2 bg-emerald-400 rounded-full animate-pulse"></div>
+<span class="text-emerald-400 text-sm font-medium tracking-wider">AVAILABLE FOR OPPORTUNITIES</span>
+</div>
+<h1 class="text-6xl lg:text-7xl font-semibold tracking-tighter leading-none mb-6">
+                    Building reliable<br/>
+<span class="gradient-text">mobile apps</span><br/>
+                    and backend services.
                 </h1>
-                
-                <p class="max-w-lg text-xl text-slate-400 mb-8">
-                    Award-winning Senior Mobile Engineer with 9+ years of experience 
-                    crafting scalable Flutter, Jetpack Compose &amp; Kotlin Multiplatform solutions 
-                    for large-scale e-governance platforms.
+<p class="max-w-lg text-xl text-slate-400 mb-8">
+                    Senior Mobile Developer with 9+ years of experience in Android, Flutter, Jetpack Compose and Kotlin Multiplatform, with backend development experience in Spring Boot and Ktor.
                 </p>
-
-                <div class="flex flex-wrap items-center gap-4">
-                    <a href="#projects" 
-                       class="group inline-flex items-center justify-center gap-x-3 bg-indigo-600 hover:bg-indigo-500 transition-all px-8 h-14 rounded-3xl font-semibold text-white shadow-lg shadow-indigo-950/50">
+<div class="flex flex-wrap items-center gap-4">
+<a class="group inline-flex items-center justify-center gap-x-3 bg-indigo-600 hover:bg-indigo-500 transition-all px-8 h-14 rounded-3xl font-semibold text-white shadow-lg shadow-indigo-950/50" href="#projects">
                         Explore Projects
                         <i class="fa-solid fa-arrow-right group-hover:translate-x-1 transition-transform"></i>
-                    </a>
-                    
-                    <a href="#contact" 
-                       class="inline-flex items-center justify-center gap-x-3 border border-white/30 hover:bg-white/5 transition-all px-7 h-14 rounded-3xl font-medium">
+</a>
+<a class="inline-flex items-center justify-center gap-x-3 border border-white/30 hover:bg-white/5 transition-all px-7 h-14 rounded-3xl font-medium" href="#contact">
                         Let's Connect
                     </a>
-                </div>
-
-                <!-- Quick Stats -->
-                <div class="flex items-center gap-x-8 mt-10 pt-6 border-t border-white/10">
-                    <div>
-                        <div class="text-3xl font-semibold tracking-tighter">9+</div>
-                        <div class="text-xs uppercase tracking-[1.5px] text-slate-500">Years Experience</div>
-                    </div>
-                    <div>
-                        <div class="text-3xl font-semibold tracking-tighter">2</div>
-                        <div class="text-xs uppercase tracking-[1.5px] text-slate-500">National Awards</div>
-                    </div>
-                    <div>
-                        <div class="text-3xl font-semibold tracking-tighter">50K+</div>
-                        <div class="text-xs uppercase tracking-[1.5px] text-slate-500">Users Impacted</div>
-                    </div>
-                </div>
-            </div>
-
-            <!-- Right: Improved Code Visual -->
-            <div class="lg:col-span-5">
-                <div class="code-window bg-slate-900 border border-white/10 rounded-3xl overflow-hidden shadow-2xl">
-                    <!-- Code Header -->
-                    <div class="px-5 py-3.5 bg-slate-950/70 flex items-center justify-between border-b border-white/10">
-                        <div class="flex items-center gap-x-2">
-                            <div class="flex gap-x-1.5">
-                                <div class="w-3 h-3 rounded-full bg-red-500"></div>
-                                <div class="w-3 h-3 rounded-full bg-yellow-500"></div>
-                                <div class="w-3 h-3 rounded-full bg-emerald-500"></div>
-                            </div>
-                            <span class="ml-3 text-xs font-mono text-slate-400">DashboardViewModel.kt</span>
-                        </div>
-                        <div class="text-[10px] px-2.5 py-px rounded bg-white/5 text-slate-400">Kotlin + Clean Arch</div>
-                    </div>
-                    
-                    <!-- Improved Code Content -->
-                    <div class="p-6 font-mono text-sm leading-relaxed bg-[#0f172a]">
+</div>
+<!-- Quick Stats -->
+<div class="flex items-center gap-x-8 mt-10 pt-6 border-t border-white/10">
+<div>
+<div class="text-3xl font-semibold tracking-tighter">9+</div>
+<div class="text-xs uppercase tracking-[1.5px] text-slate-500">Years Experience</div>
+</div>
+<div>
+<div class="text-3xl font-semibold tracking-tighter">2</div>
+<div class="text-xs uppercase tracking-[1.5px] text-slate-500">Project recognitions</div>
+</div>
+<div>
+<div class="text-3xl font-semibold tracking-tighter">6,500+</div>
+<div class="text-xs uppercase tracking-[1.5px] text-slate-500">App downloads</div>
+</div>
+</div>
+</div>
+<!-- Right: Improved Code Visual -->
+<div class="lg:col-span-5">
+<div class="code-window bg-slate-900 border border-white/10 rounded-3xl overflow-hidden shadow-2xl">
+<!-- Code Header -->
+<div class="px-5 py-3.5 bg-slate-950/70 flex items-center justify-between border-b border-white/10">
+<div class="flex items-center gap-x-2">
+<div class="flex gap-x-1.5">
+<div class="w-3 h-3 rounded-full bg-red-500"></div>
+<div class="w-3 h-3 rounded-full bg-yellow-500"></div>
+<div class="w-3 h-3 rounded-full bg-emerald-500"></div>
+</div>
+<span class="ml-3 text-xs font-mono text-slate-400">DashboardViewModel.kt</span>
+</div>
+<div class="text-[10px] px-2.5 py-px rounded bg-white/5 text-slate-400">Kotlin + Clean Arch</div>
+</div>
+<!-- Improved Code Content -->
+<div class="p-6 font-mono text-sm leading-relaxed bg-[#0f172a]">
 <pre class="text-emerald-300"><code>class DashboardViewModel @Inject constructor(
     private val repository: MiningRepository
 ) : ViewModel() {
@@ -271,398 +259,352 @@
             }
     }
 }</code></pre>
-                    </div>
-                </div>
-            </div>
-        </div>
-    </header>
-
-    <!-- ABOUT -->
-    <section id="about" class="max-w-screen-2xl mx-auto px-8 py-16 border-t border-white/10">
-        <div class="max-w-3xl">
-            <div class="uppercase tracking-[3px] text-xs font-semibold text-indigo-400 mb-3">WHO I AM</div>
-            <h2 class="text-5xl font-semibold tracking-tighter mb-6">Senior Mobile Developer<br>with a passion for public impact.</h2>
-            
-            <div class="prose prose-invert text-slate-300 max-w-none">
-                <p class="text-lg">I am an award-winning engineer specializing in high-performance cross-platform mobile development. 
-                With deep expertise in <span class="text-white font-medium">Flutter &amp; Dart</span> and <span class="text-white font-medium">Native Android (Kotlin / Jetpack Compose)</span>, 
-                I have spent the last 5+ years building mission-critical applications for government enterprises.</p>
-                
-                <p class="mt-4">My work focuses on Clean Architecture, reactive state management (GetX &amp; Compose), and seamless backend integrations 
-                using Spring Boot and Ktor. I thrive on delivering responsive, scalable apps that serve hundreds of thousands of citizens.</p>
-            </div>
-
-            <div class="mt-8 flex flex-wrap gap-3">
-                <div class="px-4 py-2 rounded-2xl bg-white/5 text-sm flex items-center gap-x-2">
-                    <i class="fa-solid fa-map-marker-alt text-indigo-400"></i>
-                    <span>Hyderabad, India</span>
-                </div>
-                <div class="px-4 py-2 rounded-2xl bg-white/5 text-sm flex items-center gap-x-2">
-                    <i class="fa-solid fa-globe text-indigo-400"></i>
-                    <span>Open to remote &amp; on-site roles</span>
-                </div>
-            </div>
-        </div>
-    </section>
-
-    <!-- EXPERIENCE -->
-    <section id="experience" class="max-w-screen-2xl mx-auto px-8 py-16 border-t border-white/10 bg-slate-900/50">
-        <div class="max-w-screen-xl mx-auto">
-            <div class="flex items-end justify-between mb-10">
-                <div>
-                    <div class="uppercase tracking-[3px] text-xs font-semibold text-indigo-400 mb-2">CAREER JOURNEY</div>
-                    <h2 class="text-5xl font-semibold tracking-tighter">Professional Experience</h2>
-                </div>
-                <a href="#contact" class="hidden md:block text-sm font-medium text-indigo-400 hover:text-indigo-300 transition-colors">
+</div>
+</div>
+</div>
+</div>
+</header>
+<!-- ABOUT -->
+<section class="max-w-screen-2xl mx-auto px-8 py-16 border-t border-white/10" id="about">
+<div class="max-w-3xl">
+<div class="uppercase tracking-[3px] text-xs font-semibold text-indigo-400 mb-3">WHO I AM</div>
+<h2 class="text-5xl font-semibold tracking-tighter mb-6">Senior Mobile Developer<br/>based in Hyderabad.</h2>
+<div class="prose prose-invert text-slate-300 max-w-none"><p class="text-lg">I have over 9 years of experience developing mobile applications, including citizen-facing applications for Telangana government departments through NIC, Hyderabad. I work with Kotlin, Java, Jetpack Compose, Flutter and Kotlin Multiplatform.</p><p class="mt-4">My experience includes REST APIs, Spring Boot, Ktor, Aadhaar authentication, payment gateways, offline data synchronisation and Google ML Kit. I also develop and publish Android applications independently under RockeshTech, with 6,500+ combined downloads.</p></div>
+<div class="mt-8 flex flex-wrap gap-3">
+<div class="px-4 py-2 rounded-2xl bg-white/5 text-sm flex items-center gap-x-2">
+<i class="fa-solid fa-map-marker-alt text-indigo-400"></i>
+<span>Hyderabad, India</span>
+</div>
+<div class="px-4 py-2 rounded-2xl bg-white/5 text-sm flex items-center gap-x-2">
+<i class="fa-solid fa-globe text-indigo-400"></i>
+<span>Open to remote &amp; on-site roles</span>
+</div>
+</div>
+</div>
+</section>
+<!-- EXPERIENCE -->
+<section class="max-w-screen-2xl mx-auto px-8 py-16 border-t border-white/10 bg-slate-900/50" id="experience">
+<div class="max-w-screen-xl mx-auto">
+<div class="flex items-end justify-between mb-10">
+<div>
+<div class="uppercase tracking-[3px] text-xs font-semibold text-indigo-400 mb-2">CAREER JOURNEY</div>
+<h2 class="text-5xl font-semibold tracking-tighter">Professional Experience</h2>
+</div>
+<a class="hidden md:block text-sm font-medium text-indigo-400 hover:text-indigo-300 transition-colors" href="#contact">
                     Open to new opportunities →
                 </a>
-            </div>
-
-            <!-- Timeline -->
-            <div class="max-w-4xl space-y-10">
-                
-                <!-- Current Role -->
-                <div class="timeline-item flex gap-6">
-                    <div class="flex-shrink-0 w-10 h-10 rounded-2xl bg-indigo-600 flex items-center justify-center mt-1">
-                        <i class="fa-solid fa-briefcase text-white"></i>
-                    </div>
-                    <div class="flex-1">
-                        <div class="flex flex-col sm:flex-row sm:items-center sm:justify-between gap-y-1 mb-3">
-                            <div>
-                                <h3 class="text-2xl font-semibold tracking-tight">Senior Programmer</h3>
-                                <p class="text-indigo-400">Silver Touch Technologies / Velocis Systems</p>
-                            </div>
-                            <div class="text-sm text-slate-400 font-medium">Oct 2022 — Present</div>
-                        </div>
-                        <div class="text-sm text-emerald-400 mb-4 flex items-center gap-x-2">
-                            <i class="fa-solid fa-building"></i> 
-                            <span>Deputed to National Informatics Centre (NIC), Hyderabad</span>
-                        </div>
-                        
-                        <div class="mb-4">
-                            <p class="font-medium text-white mb-2">Project: TS e-Mining &amp; SBTET TG Software Suite</p>
-                            <ul class="space-y-2 text-sm text-slate-300">
-                                <li class="flex gap-x-3"><span class="mt-1.5 block w-1 h-1 rounded-full bg-indigo-400 flex-shrink-0"></span> Architected cross-platform Flutter applications and native Kotlin (Jetpack Compose) modules using Clean Architecture.</li>
-                                <li class="flex gap-x-3"><span class="mt-1.5 block w-1 h-1 rounded-full bg-indigo-400 flex-shrink-0"></span> Mastered GetX &amp; Compose state management for complex reactive data flows and enterprise routing.</li>
-                                <li class="flex gap-x-3"><span class="mt-1.5 block w-1 h-1 rounded-full bg-indigo-400 flex-shrink-0"></span> Built Native Bridges &amp; Kotlin Multiplatform (KMP) shared modules for unified business logic and hardware access.</li>
-                                <li class="flex gap-x-3"><span class="mt-1.5 block w-1 h-1 rounded-full bg-indigo-400 flex-shrink-0"></span> Integrated REST APIs with Ktor + Retrofit + Coroutines. Managed high-traffic Play Store releases with excellent crash-free rates.</li>
-                            </ul>
-                        </div>
-                    </div>
-                </div>
-
-                <!-- Previous Role 1 -->
-                <div class="timeline-item flex gap-6">
-                    <div class="flex-shrink-0 w-10 h-10 rounded-2xl bg-slate-700 flex items-center justify-center mt-1">
-                        <i class="fa-solid fa-laptop-code text-white"></i>
-                    </div>
-                    <div class="flex-1">
-                        <div class="flex flex-col sm:flex-row sm:items-center sm:justify-between gap-y-1 mb-3">
-                            <div>
-                                <h3 class="text-2xl font-semibold tracking-tight">IT Associate</h3>
-                                <p class="text-indigo-400">Transaction Analysts (India) Pvt. Ltd.</p>
-                            </div>
-                            <div class="text-sm text-slate-400 font-medium">Jan 2022 — Sep 2022</div>
-                        </div>
-                        
-                        <div class="mb-4">
-                            <p class="font-medium text-white mb-2">T AppFolio (MeeSeva) Ecosystem</p>
-                            <ul class="space-y-2 text-sm text-slate-300">
-                                <li class="flex gap-x-3"><span class="mt-1.5 block w-1 h-1 rounded-full bg-indigo-400 flex-shrink-0"></span> Enhanced native Kotlin modules and Flutter UI components for citizen services platform.</li>
-                                <li class="flex gap-x-3"><span class="mt-1.5 block w-1 h-1 rounded-full bg-indigo-400 flex-shrink-0"></span> Leveraged Kotlin Coroutines &amp; Flow for optimized background processing and real-time notifications.</li>
-                                <li class="flex gap-x-3"><span class="mt-1.5 block w-1 h-1 rounded-full bg-indigo-400 flex-shrink-0"></span> Resolved cross-platform performance issues, memory leaks, and improved startup times for large-scale government users.</li>
-                            </ul>
-                        </div>
-                    </div>
-                </div>
-
-                <!-- Earlier Role -->
-                <div class="timeline-item flex gap-6">
-                    <div class="flex-shrink-0 w-10 h-10 rounded-2xl bg-slate-700 flex items-center justify-center mt-1">
-                        <i class="fa-solid fa-mobile-alt text-white"></i>
-                    </div>
-                    <div class="flex-1">
-                        <div class="flex flex-col sm:flex-row sm:items-center sm:justify-between gap-y-1 mb-3">
-                            <div>
-                                <h3 class="text-2xl font-semibold tracking-tight">Programmer / Sr. Programmer</h3>
-                                <p class="text-indigo-400">Deputed to National Informatics Centre (NIC)</p>
-                            </div>
-                            <div class="text-sm text-slate-400 font-medium">Jan 2017 — Dec 2021</div>
-                        </div>
-                        
-                        <div class="mb-4">
-                            <p class="font-medium text-white mb-2">Projects: mPoS, T-Ration, School Donation (Native Android — Java)</p>
-                            <ul class="space-y-2 text-sm text-slate-300">
-                                <li class="flex gap-x-3"><span class="mt-1.5 block w-1 h-1 rounded-full bg-indigo-400 flex-shrink-0"></span> Developed mission-critical native Android applications supporting state-wide distribution systems.</li>
-                                <li class="flex gap-x-3"><span class="mt-1.5 block w-1 h-1 rounded-full bg-indigo-400 flex-shrink-0"></span> Engineered biometric authentication modules and secure transaction processing in Java.</li>
-                                <li class="flex gap-x-3"><span class="mt-1.5 block w-1 h-1 rounded-full bg-indigo-400 flex-shrink-0"></span> Integrated Bluetooth thermal printer SDKs and Google Maps SDK for real-time logistics and geofencing.</li>
-                                <li class="flex gap-x-3"><span class="mt-1.5 block w-1 h-1 rounded-full bg-indigo-400 flex-shrink-0"></span> Optimized legacy Java code for performance on low-end hardware devices.</li>
-                            </ul>
-                        </div>
-                    </div>
-                </div>
-            </div>
-        </div>
-    </section>
-
-    <!-- PROJECTS -->
-    <section id="projects" class="max-w-screen-2xl mx-auto px-8 py-20">
-        <div class="max-w-screen-xl mx-auto">
-            <div class="flex justify-between items-end mb-10">
-                <div>
-                    <div class="text-indigo-400 text-xs tracking-[3px] font-semibold mb-2">SELECTED WORK</div>
-                    <h2 class="text-5xl font-semibold tracking-tighter">Featured Projects</h2>
-                </div>
-                <div class="text-sm text-slate-400 hidden md:block">Government • Enterprise • High Impact</div>
-            </div>
-
-            <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-6">
-                
-                <!-- Project 1: TS e-Mining & SBTET TG (Updated) -->
-                <div class="project-card group bg-slate-900 border border-white/10 rounded-3xl p-7 flex flex-col modern-card">
-                    <div class="flex justify-between items-start mb-5">
-                        <div>
-                            <div class="font-semibold text-2xl tracking-tight">TS e-Mining &amp; SBTET TG</div>
-                            <div class="text-emerald-400 text-sm font-medium flex items-center gap-x-1.5 mt-1">
-                                <i class="fa-solid fa-trophy"></i>
-                                <span>SKOCH Order of Merit 2024</span>
-                            </div>
-                        </div>
-                        <div class="px-3 py-1 text-xs rounded-2xl bg-emerald-950 text-emerald-400 border border-emerald-900">LIVE</div>
-                    </div>
-                    
-                    <p class="text-slate-300 flex-1">Architected the complete enterprise mobile software suite for <strong>TS e-Mining</strong> and <strong>SBTET TG</strong> (State Board of Technical Education &amp; Training, Telangana) using Flutter, Jetpack Compose, and Kotlin Multiplatform. Built high-performance cross-platform apps with Clean Architecture, advanced state management, and robust backend integrations.</p>
-                    
-                    <div class="mt-6">
-                        <div class="flex flex-wrap gap-2 mb-5">
-                            <span class="tech-tag">Flutter</span>
-                            <span class="tech-tag">GetX</span>
-                            <span class="tech-tag">Jetpack Compose</span>
-                            <span class="tech-tag">KMP</span>
-                            <span class="tech-tag">Ktor</span>
-                            <span class="tech-tag">ML Kit</span>
-                        </div>
-                        <div class="text-xs text-slate-400">National award-winning dual-purpose government suite (Mining + Technical Education)</div>
-                    </div>
-                </div>
-
-                <!-- Project 2: T AppFolio -->
-                <div class="project-card group bg-slate-900 border border-white/10 rounded-3xl p-7 flex flex-col modern-card">
-                    <div class="flex justify-between items-start mb-5">
-                        <div>
-                            <div class="font-semibold text-2xl tracking-tight">T AppFolio (MeeSeva)</div>
-                            <div class="text-sky-400 text-sm font-medium flex items-center gap-x-1.5 mt-1">
-                                <i class="fa-solid fa-rocket"></i>
-                                <span>20%+ Performance Improvement</span>
-                            </div>
-                        </div>
-                    </div>
-                    
-                    <p class="text-slate-300 flex-1">Enhanced citizen service delivery platform with modern Kotlin + Flutter hybrid architecture. Focused on performance optimization, real-time notifications, and seamless cross-platform experience.</p>
-                    
-                    <div class="mt-6">
-                        <div class="flex flex-wrap gap-2 mb-5">
-                            <span class="tech-tag">Flutter</span>
-                            <span class="tech-tag">Kotlin</span>
-                            <span class="tech-tag">Jetpack Compose</span>
-                            <span class="tech-tag">Kotlin Coroutines</span>
-                            <span class="tech-tag">Firebase</span>
-                        </div>
-                        <div class="text-xs text-slate-400">Large-scale government citizen services application</div>
-                    </div>
-                </div>
-
-                <!-- Project 3 -->
-                <div class="project-card group bg-slate-900 border border-white/10 rounded-3xl p-7 flex flex-col modern-card">
-                    <div class="flex justify-between items-start mb-5">
-                        <div>
-                            <div class="font-semibold text-2xl tracking-tight">mPoS • T-Ration • School Donation</div>
-                            <div class="text-amber-400 text-sm font-medium flex items-center gap-x-1.5 mt-1">
-                                <i class="fa-solid fa-globe"></i>
-                                <span>State-wide Impact</span>
-                            </div>
-                        </div>
-                    </div>
-                    
-                    <p class="text-slate-300 flex-1">Built and maintained multiple mission-critical native Android applications (Java) supporting biometric authentication, Bluetooth printing, real-time logistics tracking, and public distribution systems across the state.</p>
-                    
-                    <div class="mt-6">
-                        <div class="flex flex-wrap gap-2 mb-5">
-                            <span class="tech-tag">Native Android</span>
-                            <span class="tech-tag">Java</span>
-                            <span class="tech-tag">Google Maps SDK</span>
-                            <span class="tech-tag">Bluetooth SDK</span>
-                            <span class="tech-tag">Biometric Auth</span>
-                        </div>
-                        <div class="text-xs text-slate-400">Core infrastructure for government distribution &amp; donation systems</div>
-                    </div>
-                </div>
-            </div>
-        </div>
-    </section>
-
-    <!-- SKILLS -->
-    <section id="skills" class="max-w-screen-2xl mx-auto px-8 py-16 border-t border-white/10 bg-slate-900/60">
-        <div class="max-w-screen-xl mx-auto">
-            <div class="text-center mb-12">
-                <div class="text-indigo-400 tracking-[3px] text-xs font-semibold mb-3">EXPERTISE</div>
-                <h2 class="text-5xl font-semibold tracking-tighter">Technical Skills</h2>
-            </div>
-
-            <div class="grid md:grid-cols-2 lg:grid-cols-4 gap-5">
-                <!-- Flutter -->
-                <div class="glass rounded-3xl p-7 border border-white/10">
-                    <div class="flex items-center gap-x-3 mb-5">
-                        <i class="fa-brands fa-flutter text-3xl text-sky-400"></i>
-                        <div class="font-semibold text-xl">Flutter &amp; Dart</div>
-                    </div>
-                    <div class="space-y-2 text-sm">
-                        <div class="flex justify-between text-xs"><span>GetX State Management</span><span class="text-emerald-400">Expert</span></div>
-                        <div class="flex justify-between text-xs"><span>Responsive UI / Custom Widgets</span><span class="text-emerald-400">Expert</span></div>
-                        <div class="flex justify-between text-xs"><span>Native Bridges (Kotlin/Swift)</span><span class="text-emerald-400">Advanced</span></div>
-                    </div>
-                </div>
-
-                <!-- Native Android -->
-                <div class="glass rounded-3xl p-7 border border-white/10">
-                    <div class="flex items-center gap-x-3 mb-5">
-                        <i class="fa-brands fa-android text-3xl text-emerald-400"></i>
-                        <div class="font-semibold text-xl">Native Android</div>
-                    </div>
-                    <div class="space-y-2 text-sm">
-                        <div class="flex justify-between text-xs"><span>Kotlin + Jetpack Compose</span><span class="text-emerald-400">Expert</span></div>
-                        <div class="flex justify-between text-xs"><span>Kotlin Multiplatform (KMP)</span><span class="text-emerald-400">Advanced</span></div>
-                        <div class="flex justify-between text-xs"><span>Coroutines, Flow &amp; Architecture</span><span class="text-emerald-400">Expert</span></div>
-                    </div>
-                </div>
-
-                <!-- Backend & APIs -->
-                <div class="glass rounded-3xl p-7 border border-white/10">
-                    <div class="flex items-center gap-x-3 mb-5">
-                        <i class="fa-solid fa-server text-3xl text-amber-400"></i>
-                        <div class="font-semibold text-xl">Backend &amp; APIs</div>
-                    </div>
-                    <div class="space-y-2 text-sm">
-                        <div class="flex justify-between text-xs"><span>RESTful APIs &amp; Retrofit</span><span class="text-emerald-400">Expert</span></div>
-                        <div class="flex justify-between text-xs"><span>Ktor + Spring Boot</span><span class="text-emerald-400">Advanced</span></div>
-                        <div class="flex justify-between text-xs"><span>Firebase (Auth, Firestore, FCM)</span><span class="text-emerald-400">Advanced</span></div>
-                    </div>
-                </div>
-
-                <!-- Tools & Architecture -->
-                <div class="glass rounded-3xl p-7 border border-white/10">
-                    <div class="flex items-center gap-x-3 mb-5">
-                        <i class="fa-solid fa-tools text-3xl text-violet-400"></i>
-                        <div class="font-semibold text-xl">Architecture &amp; Tools</div>
-                    </div>
-                    <div class="space-y-2 text-sm">
-                        <div class="flex justify-between text-xs"><span>Clean Architecture</span><span class="text-emerald-400">Expert</span></div>
-                        <div class="flex justify-between text-xs"><span>CI/CD • Fastlane • GitHub Actions</span><span class="text-emerald-400">Advanced</span></div>
-                        <div class="flex justify-between text-xs"><span>Play Store &amp; App Store Deployment</span><span class="text-emerald-400">Expert</span></div>
-                    </div>
-                </div>
-            </div>
-
-            <!-- Additional skills -->
-            <div class="mt-6 flex flex-wrap gap-2 justify-center">
-                <span class="px-4 py-1.5 text-xs rounded-3xl bg-white/5 border border-white/10">Google Maps SDK</span>
-                <span class="px-4 py-1.5 text-xs rounded-3xl bg-white/5 border border-white/10">Google ML Kit</span>
-                <span class="px-4 py-1.5 text-xs rounded-3xl bg-white/5 border border-white/10">Razorpay &amp; Payment Gateways</span>
-                <span class="px-4 py-1.5 text-xs rounded-3xl bg-white/5 border border-white/10">Bluetooth SDK Integration</span>
-                <span class="px-4 py-1.5 text-xs rounded-3xl bg-white/5 border border-white/10">Modular Code &amp; Testing</span>
-            </div>
-        </div>
-    </section>
-
-    <!-- AWARDS -->
-    <section id="awards" class="max-w-screen-2xl mx-auto px-8 py-20 border-t border-white/10">
-        <div class="max-w-screen-xl mx-auto">
-            <div class="text-center mb-12">
-                <div class="text-indigo-400 tracking-[3px] text-xs font-semibold mb-3">RECOGNITION</div>
-                <h2 class="text-5xl font-semibold tracking-tighter">Awards &amp; Achievements</h2>
-            </div>
-
-            <div class="grid md:grid-cols-2 gap-6 max-w-4xl mx-auto">
-                <div class="glass rounded-3xl p-8 border border-white/10 modern-card">
-                    <div class="flex items-start gap-x-4">
-                        <div class="text-5xl text-amber-400 mt-1">
-                            <i class="fa-solid fa-medal"></i>
-                        </div>
-                        <div class="flex-1">
-                            <div class="font-semibold text-2xl tracking-tight">SKOCH Order of Merit</div>
-                            <div class="text-emerald-400 font-medium">2024</div>
-                            <p class="mt-4 text-slate-300">Awarded for technical excellence and outstanding contribution to the <span class="font-medium text-white">TS e-Mining Project</span> — a landmark digital transformation initiative.</p>
-                        </div>
-                    </div>
-                </div>
-
-                <div class="glass rounded-3xl p-8 border border-white/10 modern-card">
-                    <div class="flex items-start gap-x-4">
-                        <div class="text-5xl text-sky-400 mt-1">
-                            <i class="fa-solid fa-tachometer-alt"></i>
-                        </div>
-                        <div class="flex-1">
-                            <div class="font-semibold text-2xl tracking-tight">Digital Transformation Excellence Award</div>
-                            <div class="text-emerald-400 font-medium">2024</div>
-                            <p class="mt-4 text-slate-300">Recognized for innovation in developing government mobile solutions that drive large-scale digital transformation across public services.</p>
-                        </div>
-                    </div>
-                </div>
-            </div>
-        </div>
-    </section>
-
-    <!-- CONTACT -->
-    <section id="contact" class="max-w-screen-2xl mx-auto px-8 py-20 border-t border-white/10 bg-slate-900">
-        <div class="max-w-2xl mx-auto text-center">
-            <div class="text-indigo-400 tracking-[3px] text-xs font-semibold mb-3">LET'S BUILD SOMETHING GREAT</div>
-            <h2 class="text-6xl font-semibold tracking-tighter mb-4">Ready to collaborate?</h2>
-            <p class="text-xl text-slate-300 max-w-md mx-auto">I'm currently open to Senior Mobile Engineering roles, architecture consulting, and impactful projects.</p>
-
-            <div class="mt-10 flex flex-col sm:flex-row items-center justify-center gap-4">
-                <a href="mailto:rakeshraparthi8@gmail.com" 
-                   class="group flex-1 sm:flex-none inline-flex items-center justify-center gap-x-3 bg-white hover:bg-slate-100 transition-all text-slate-950 font-semibold px-10 h-14 rounded-3xl">
-                    <i class="fa-solid fa-paper-plane"></i>
-                    <span>Send an Email</span>
-                </a>
-                
-                <a href="https://www.linkedin.com/in/rakesh-raparthi-a18334231" target="_blank"
-                   class="flex-1 sm:flex-none inline-flex items-center justify-center gap-x-3 border border-white/30 hover:bg-white/5 transition-all px-8 h-14 rounded-3xl font-medium">
-                    <i class="fa-brands fa-linkedin"></i>
-                    <span>Connect on LinkedIn</span>
-                </a>
-            </div>
-
-            <div class="mt-12 pt-8 border-t border-white/10 flex flex-wrap justify-center gap-x-8 gap-y-4 text-sm">
-                <a href="tel:+916300154453" class="flex items-center gap-x-2 text-slate-300 hover:text-white transition-colors">
-                    <i class="fa-solid fa-phone text-indigo-400"></i>
-                    <span>+91 63001 54453</span>
-                </a>
-                <a href="mailto:rakeshraparthi8@gmail.com" class="flex items-center gap-x-2 text-slate-300 hover:text-white transition-colors">
-                    <i class="fa-solid fa-envelope text-indigo-400"></i>
-                    <span>rakeshraparthi8@gmail.com</span>
-                </a>
-                <span class="flex items-center gap-x-2 text-slate-300">
-                    <i class="fa-solid fa-map-marker-alt text-indigo-400"></i>
-                    <span>Hyderabad, India</span>
-                </span>
-            </div>
-        </div>
-    </section>
-
-    <!-- FOOTER -->
-    <footer class="border-t border-white/10 py-8 px-8 text-center text-xs text-slate-500">
-        <div class="max-w-screen-2xl mx-auto flex flex-col md:flex-row items-center justify-between gap-y-3">
-            <div>© 2026 Rakesh Raparthi. Crafted with precision.</div>
-            <div class="flex items-center gap-x-5">
-                <a href="https://www.linkedin.com/in/rakesh-raparthi-a18334231" target="_blank" class="hover:text-slate-300 transition-colors">LinkedIn</a>
-                <span class="text-white/20">•</span>
-                <span>Flutter • Kotlin • Clean Architecture</span>
-            </div>
-        </div>
-    </footer>
-
-    <script>
+</div>
+<!-- Timeline -->
+<div class="max-w-4xl space-y-10">
+<!-- Current Role -->
+<div class="timeline-item flex gap-6">
+<div class="flex-shrink-0 w-10 h-10 rounded-2xl bg-indigo-600 flex items-center justify-center mt-1">
+<i class="fa-solid fa-briefcase text-white"></i>
+</div>
+<div class="flex-1">
+<div class="flex flex-col sm:flex-row sm:items-center sm:justify-between gap-y-1 mb-3">
+<div>
+<h3 class="text-2xl font-semibold tracking-tight">Senior Programmer</h3>
+<p class="text-indigo-400">Silver Touch Technologies Ltd. | Oct 2025 – Present</p>
+</div>
+<div class="text-sm text-slate-400 font-medium"></div><p class="text-sm text-slate-400">Velocis Systems Pvt. Ltd. | Sep 2022 – Sep 2025</p>
+</div>
+<div class="text-sm text-emerald-400 mb-4 flex items-center gap-x-2">
+<i class="fa-solid fa-building"></i>
+<span>Deputed to National Informatics Centre (NIC), Hyderabad</span>
+</div>
+<div class="mb-4">
+<p class="font-medium text-white mb-2">Project: TS e-Mining &amp; SBTET TG Software Suite</p>
+<ul class="space-y-2 text-sm text-slate-300">
+<li class="list-disc ml-4">Developed Flutter applications for mining permits and mineral transport, with Ktor REST APIs and ICICI and Razorpay payment gateways.</li>
+<li class="list-disc ml-4">Implemented vehicle registration number recognition using ML Kit OCR, offline SQLite storage and background synchronisation.</li>
+<li class="list-disc ml-4">Developed SBTET inspection and student modules using Flutter, GetX, Google Maps, FCM and Kotlin Multiplatform shared modules.</li>
+<li class="list-disc ml-4">Improved TS e-Mining application performance by 40% through code and database query optimisation; supported UAT and production releases.</li>
+</ul>
+</div>
+</div>
+</div>
+<!-- Previous Role 1 -->
+<div class="timeline-item flex gap-6">
+<div class="flex-shrink-0 w-10 h-10 rounded-2xl bg-slate-700 flex items-center justify-center mt-1">
+<i class="fa-solid fa-laptop-code text-white"></i>
+</div>
+<div class="flex-1">
+<div class="flex flex-col sm:flex-row sm:items-center sm:justify-between gap-y-1 mb-3">
+<div>
+<h3 class="text-2xl font-semibold tracking-tight">IT Associate</h3>
+<p class="text-indigo-400">Transaction Analysts (India) Pvt. Ltd.</p>
+</div>
+<div class="text-sm text-slate-400 font-medium">Jan 2022 — Sep 2022</div>
+</div>
+<div class="mb-4">
+<p class="font-medium text-white mb-2">T AppFolio (MeeSeva) Ecosystem</p>
+<ul class="space-y-2 text-sm text-slate-300">
+<li class="list-disc ml-4">Maintained Spring Boot and Ktor microservices for Telangana e-governance applications.</li>
+<li class="list-disc ml-4">Contributed to T App Folio (MeeSeva), the citizen services platform.</li>
+<li class="list-disc ml-4">Optimised API response times and implemented ML-based validation for citizen service requests.</li>
+</ul>
+</div>
+</div>
+</div>
+<!-- Earlier Role -->
+<div class="timeline-item flex gap-6">
+<div class="flex-shrink-0 w-10 h-10 rounded-2xl bg-slate-700 flex items-center justify-center mt-1">
+<i class="fa-solid fa-mobile-alt text-white"></i>
+</div>
+<div class="flex-1">
+<div class="flex flex-col sm:flex-row sm:items-center sm:justify-between gap-y-1 mb-3">
+<div>
+<h3 class="text-2xl font-semibold tracking-tight">Programmer / Sr. Programmer</h3>
+<p class="text-indigo-400">Deputed to National Informatics Centre (NIC)</p>
+</div>
+<div class="text-sm text-slate-400 font-medium">Jan 2017 — Dec 2021</div>
+</div>
+<div class="mb-4">
+<p class="font-medium text-white mb-2">Projects: mPoS, T-Ration, School Donation (Native Android — Java)</p>
+<ul class="space-y-2 text-sm text-slate-300">
+<li class="flex gap-x-3"><span class="mt-1.5 block w-1 h-1 rounded-full bg-indigo-400 flex-shrink-0"></span> Developed mission-critical native Android applications supporting state-wide distribution systems.</li>
+<li class="flex gap-x-3"><span class="mt-1.5 block w-1 h-1 rounded-full bg-indigo-400 flex-shrink-0"></span> Engineered biometric authentication modules and secure transaction processing in Java.</li>
+<li class="flex gap-x-3"><span class="mt-1.5 block w-1 h-1 rounded-full bg-indigo-400 flex-shrink-0"></span> Integrated Bluetooth thermal printer SDKs and Google Maps SDK for real-time logistics and geofencing.</li>
+<li class="flex gap-x-3"><span class="mt-1.5 block w-1 h-1 rounded-full bg-indigo-400 flex-shrink-0"></span> Optimised legacy Java code for performance on low-end hardware devices.</li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- PROJECTS -->
+<section class="max-w-screen-2xl mx-auto px-8 py-20" id="projects">
+<div class="max-w-screen-xl mx-auto">
+<div class="flex justify-between items-end mb-10">
+<div>
+<div class="text-indigo-400 text-xs tracking-[3px] font-semibold mb-2">SELECTED WORK</div>
+<h2 class="text-5xl font-semibold tracking-tighter">Featured Projects</h2>
+</div>
+<div class="text-sm text-slate-400 hidden md:block">Government • Enterprise • High Impact</div>
+</div>
+<div class="grid md:grid-cols-2 lg:grid-cols-3 gap-6">
+<!-- Project 1: TS e-Mining & SBTET TG (Updated) -->
+<div class="project-card group bg-slate-900 border border-white/10 rounded-3xl p-7 flex flex-col modern-card">
+<div class="flex justify-between items-start mb-5">
+<div>
+<div class="font-semibold text-2xl tracking-tight">TS e-Mining &amp; SBTET TG</div>
+<div class="text-emerald-400 text-sm font-medium flex items-center gap-x-1.5 mt-1">
+<i class="fa-solid fa-trophy"></i>
+<span>SKOCH Order of Merit 2024</span>
+</div>
+</div>
+<div class="px-3 py-1 text-xs rounded-2xl bg-emerald-950 text-emerald-400 border border-emerald-900">LIVE</div>
+</div>
+<p class="text-slate-300 flex-1">Architected the complete enterprise mobile software suite for <strong>TS e-Mining</strong> and <strong>SBTET TG</strong> (State Board of Technical Education &amp; Training, Telangana) using Flutter, Jetpack Compose, and Kotlin Multiplatform. Built high-performance cross-platform apps with Clean Architecture, advanced state management, and robust backend integrations.</p>
+<div class="mt-6">
+<div class="flex flex-wrap gap-2 mb-5">
+<span class="tech-tag">Flutter</span>
+<span class="tech-tag">GetX</span>
+<span class="tech-tag">Jetpack Compose</span>
+<span class="tech-tag">KMP</span>
+<span class="tech-tag">Ktor</span>
+<span class="tech-tag">ML Kit</span>
+</div>
+<div class="text-xs text-slate-400">National award-winning dual-purpose government suite (Mining + Technical Education)</div>
+</div>
+</div>
+<!-- Project 2: T AppFolio -->
+<div class="project-card group bg-slate-900 border border-white/10 rounded-3xl p-7 flex flex-col modern-card">
+<div class="flex justify-between items-start mb-5">
+<div>
+<div class="font-semibold text-2xl tracking-tight">T AppFolio (MeeSeva)</div>
+<div class="text-sky-400 text-sm font-medium flex items-center gap-x-1.5 mt-1">
+<i class="fa-solid fa-rocket"></i>
+<span>Citizen services platform</span>
+</div>
+</div>
+</div>
+<p class="text-slate-300 flex-1">Enhanced citizen service delivery platform with modern Kotlin + Flutter hybrid architecture. Focused on performance optimisation, real-time notifications, and seamless cross-platform experience.</p>
+<div class="mt-6">
+<div class="flex flex-wrap gap-2 mb-5">
+<span class="tech-tag">Flutter</span>
+<span class="tech-tag">Kotlin</span>
+<span class="tech-tag">Jetpack Compose</span>
+<span class="tech-tag">Kotlin Coroutines</span>
+<span class="tech-tag">Firebase</span>
+</div>
+<div class="text-xs text-slate-400">Large-scale government citizen services application</div>
+</div>
+</div>
+<!-- Project 3 -->
+<div class="project-card group bg-slate-900 border border-white/10 rounded-3xl p-7 flex flex-col modern-card">
+<div class="flex justify-between items-start mb-5">
+<div>
+<div class="font-semibold text-2xl tracking-tight">mPoS • T-Ration • School Donation</div>
+<div class="text-amber-400 text-sm font-medium flex items-center gap-x-1.5 mt-1">
+<i class="fa-solid fa-globe"></i>
+<span>State-wide Impact</span>
+</div>
+</div>
+</div>
+<p class="text-slate-300 flex-1">Built and maintained multiple mission-critical native Android applications (Java) supporting biometric authentication, Bluetooth printing, real-time logistics tracking, and public distribution systems across the state.</p>
+<div class="mt-6">
+<div class="flex flex-wrap gap-2 mb-5">
+<span class="tech-tag">Native Android</span>
+<span class="tech-tag">Java</span>
+<span class="tech-tag">Google Maps SDK</span>
+<span class="tech-tag">Bluetooth SDK</span>
+<span class="tech-tag">Biometric Auth</span>
+</div>
+<div class="text-xs text-slate-400">Core infrastructure for government distribution &amp; donation systems</div>
+</div>
+</div>
+</div>
+</div>
+</section><section class="max-w-screen-2xl mx-auto px-8 py-16 border-t border-white/10" id="apps"><div class="max-w-screen-xl mx-auto"><div class="text-indigo-400 text-xs tracking-[3px] font-semibold mb-2">ROCKESHTECH &amp; FREELANCE</div><h2 class="text-4xl md:text-5xl font-semibold tracking-tighter mb-4">Independent Apps</h2><p class="text-slate-400 mb-8 max-w-2xl">Applications I have developed independently, from product design to deployment, along with selected freelance work.</p><div class="grid md:grid-cols-2 lg:grid-cols-3 gap-6"><article class="project-card bg-slate-900 border border-white/10 rounded-3xl p-7 flex flex-col"><div class="text-xs text-indigo-300 mb-2">Hostel &amp; PG management</div><h3 class="text-2xl font-semibold mb-3">HostelMate</h3><p class="text-slate-300 flex-1">Rooms, beds, occupancy, resident onboarding, rent revisions, checkout settlements, flexible billing, partial payments and PDF rent receipts.</p><div class="flex flex-wrap gap-2 mt-5"><span class="tech-tag">Kotlin</span><span class="tech-tag">Jetpack Compose</span><span class="tech-tag">Spring Boot</span><span class="tech-tag">PostgreSQL</span></div><div class="flex flex-wrap gap-4 mt-5 text-sm"><a class="text-indigo-300 hover:underline" href="https://play.google.com/store/apps/details?id=com.rockeshtech.hostelmanagement" rel="noopener noreferrer" target="_blank"><i class="fa-brands fa-google-play"></i> Google Play</a></div></article><article class="project-card bg-slate-900 border border-white/10 rounded-3xl p-7 flex flex-col"><div class="text-xs text-indigo-300 mb-2">UPCOMING ANDROID RELEASE</div><h3 class="text-2xl font-semibold mb-3">SplitMates</h3><p class="text-slate-300 flex-1">Item-wise expense splitting for trips, cricket teams and shared households, including selective food and drink expenses, bill OCR, invitations and settlements.</p><div class="flex flex-wrap gap-2 mt-5"><span class="tech-tag">Expense splitting</span><span class="tech-tag">OCR</span><span class="tech-tag">Reports</span></div><div class="flex flex-wrap gap-4 mt-5 text-sm"><a class="text-indigo-300 hover:underline" href="https://play.google.com/store/apps/details?id=com.rockeshtech.splitmates" rel="noopener noreferrer" target="_blank"><i class="fa-brands fa-google-play"></i> Google Play (planned)</a><a class="text-cyan-300 hover:underline" href="https://splitmates.rockeshtech.shop/" rel="noopener noreferrer" target="_blank">Website <i class="fa-solid fa-arrow-up-right-from-square"></i></a></div></article><article class="project-card bg-slate-900 border border-white/10 rounded-3xl p-7 flex flex-col"><div class="text-xs text-indigo-300 mb-2">Voice creation tool</div><h3 class="text-2xl font-semibold mb-3">Voice Forge AI</h3><p class="text-slate-300 flex-1">Multilingual text-to-speech, voice recording, audio effects, speech rate and pitch controls, and saved audio.</p><div class="flex flex-wrap gap-2 mt-5"><span class="tech-tag">Android</span><span class="tech-tag">Text-to-speech</span><span class="tech-tag">Audio</span></div><div class="flex flex-wrap gap-4 mt-5 text-sm"><a class="text-indigo-300 hover:underline" href="https://play.google.com/store/apps/details?id=com.rockeshtech.voiceforgeai" rel="noopener noreferrer" target="_blank"><i class="fa-brands fa-google-play"></i> Google Play</a></div></article><article class="project-card bg-slate-900 border border-white/10 rounded-3xl p-7 flex flex-col"><div class="text-xs text-indigo-300 mb-2">AI prompt discovery</div><h3 class="text-2xl font-semibold mb-3">Prompt World</h3><p class="text-slate-300 flex-1">Discover AI image prompts through organised categories, curated collections, artwork previews, styles and tags.</p><div class="flex flex-wrap gap-2 mt-5"><span class="tech-tag">Android</span><span class="tech-tag">AI prompts</span></div><div class="flex flex-wrap gap-4 mt-5 text-sm"><a class="text-indigo-300 hover:underline" href="https://play.google.com/store/apps/details?id=com.rockesh.promptworld" rel="noopener noreferrer" target="_blank"><i class="fa-brands fa-google-play"></i> Google Play</a></div></article><article class="project-card bg-slate-900 border border-white/10 rounded-3xl p-7 flex flex-col"><div class="text-xs text-indigo-300 mb-2">Festival committee accounting</div><h3 class="text-2xl font-semibold mb-3">Chanda Book</h3><p class="text-slate-300 flex-1">Multi-tenant donations, expenses, sponsor gifts, live auctions, receipts, role-based access and year-wise reports.</p><div class="flex flex-wrap gap-2 mt-5"><span class="tech-tag">Kotlin</span><span class="tech-tag">Compose</span><span class="tech-tag">WebFlux</span><span class="tech-tag">PostgreSQL</span><span class="tech-tag">Firebase</span></div><div class="flex flex-wrap gap-4 mt-5 text-sm"><a class="text-indigo-300 hover:underline" href="https://play.google.com/store/apps/details?id=com.rockeshTech.mandalchandabook" rel="noopener noreferrer" target="_blank"><i class="fa-brands fa-google-play"></i> Google Play</a></div></article><article class="project-card bg-slate-900 border border-white/10 rounded-3xl p-7 flex flex-col"><div class="text-xs text-indigo-300 mb-2">Devotional app</div><h3 class="text-2xl font-semibold mb-3">Telugu Puja Vidhanam</h3><p class="text-slate-300 flex-1">Offline Telugu ritual guides, text-to-speech, devotional music and digital mantra counter. 5,000+ downloads.</p><div class="flex flex-wrap gap-2 mt-5"><span class="tech-tag">Android</span><span class="tech-tag">Offline-first</span><span class="tech-tag">TTS</span></div><div class="flex flex-wrap gap-4 mt-5 text-sm"><a class="text-indigo-300 hover:underline" href="https://play.google.com/store/apps/details?id=com.rockeshtech.VinayakaChavithi.PoojaVidhanam" rel="noopener noreferrer" target="_blank"><i class="fa-brands fa-google-play"></i> Google Play</a></div></article><article class="project-card bg-slate-900 border border-white/10 rounded-3xl p-7 flex flex-col"><div class="text-xs text-indigo-300 mb-2">Creator tool</div><h3 class="text-2xl font-semibold mb-3">Floating Teleprompter</h3><p class="text-slate-300 flex-1">Movable script overlay, HD video recording, adjustable auto-scroll, speech-synchronised scrolling and mirror mode.</p><div class="flex flex-wrap gap-2 mt-5"><span class="tech-tag">Android</span><span class="tech-tag">Camera</span><span class="tech-tag">Overlay</span></div><div class="flex flex-wrap gap-4 mt-5 text-sm"><a class="text-indigo-300 hover:underline" href="https://play.google.com/store/apps/details?id=com.rockeshtech.Teleprompter" rel="noopener noreferrer" target="_blank"><i class="fa-brands fa-google-play"></i> Google Play</a></div></article><article class="project-card bg-slate-900 border border-white/10 rounded-3xl p-7 flex flex-col"><div class="text-xs text-indigo-300 mb-2">Universal remote utility</div><h3 class="text-2xl font-semibold mb-3">Smart IR Remote</h3><p class="text-slate-300 flex-1">Control TVs, ACs and other appliances using built-in Consumer IR hardware. 1,000+ downloads.</p><div class="flex flex-wrap gap-2 mt-5"><span class="tech-tag">Android</span><span class="tech-tag">Consumer IR</span></div><div class="flex flex-wrap gap-4 mt-5 text-sm"></div></article><article class="project-card bg-slate-900 border border-white/10 rounded-3xl p-7 flex flex-col"><div class="text-xs text-indigo-300 mb-2">Freelance client project</div><h3 class="text-2xl font-semibold mb-3">ElectionGenie</h3><p class="text-slate-300 flex-1">Android and iOS election campaign management with voter lists, historical reports, task allocation and field team tracking.</p><div class="flex flex-wrap gap-2 mt-5"><span class="tech-tag">Android</span><span class="tech-tag">iOS</span><span class="tech-tag">Campaign management</span></div><div class="flex flex-wrap gap-4 mt-5 text-sm"><a class="text-indigo-300 hover:underline" href="https://play.google.com/store/apps/details?id=in.election.genie" rel="noopener noreferrer" target="_blank"><i class="fa-brands fa-google-play"></i> Google Play</a></div></article></div></div></section>
+<!-- SKILLS -->
+<section class="max-w-screen-2xl mx-auto px-8 py-16 border-t border-white/10 bg-slate-900/60" id="skills">
+<div class="max-w-screen-xl mx-auto">
+<div class="text-center mb-12">
+<div class="text-indigo-400 tracking-[3px] text-xs font-semibold mb-3">EXPERTISE</div>
+<h2 class="text-5xl font-semibold tracking-tighter">Technical Skills</h2>
+</div>
+<div class="grid md:grid-cols-2 lg:grid-cols-4 gap-5">
+<!-- Flutter -->
+<div class="glass rounded-3xl p-7 border border-white/10">
+<div class="flex items-center gap-x-3 mb-5">
+<i class="fa-brands fa-flutter text-3xl text-sky-400"></i>
+<div class="font-semibold text-xl">Flutter &amp; Dart</div>
+</div>
+<div class="space-y-2 text-sm">
+<div class="flex justify-between text-xs"><span>GetX State Management</span><span class="text-emerald-400">Expert</span></div>
+<div class="flex justify-between text-xs"><span>Responsive UI / Custom Widgets</span><span class="text-emerald-400">Expert</span></div>
+<div class="flex justify-between text-xs"><span>Native Bridges (Kotlin/Swift)</span><span class="text-emerald-400">Advanced</span></div>
+</div>
+</div>
+<!-- Native Android -->
+<div class="glass rounded-3xl p-7 border border-white/10">
+<div class="flex items-center gap-x-3 mb-5">
+<i class="fa-brands fa-android text-3xl text-emerald-400"></i>
+<div class="font-semibold text-xl">Native Android</div>
+</div>
+<div class="space-y-2 text-sm">
+<div class="flex justify-between text-xs"><span>Kotlin + Jetpack Compose</span><span class="text-emerald-400">Expert</span></div>
+<div class="flex justify-between text-xs"><span>Kotlin Multiplatform (KMP)</span><span class="text-emerald-400">Advanced</span></div>
+<div class="flex justify-between text-xs"><span>Coroutines, Flow &amp; Architecture</span><span class="text-emerald-400">Expert</span></div>
+</div>
+</div>
+<!-- Backend & APIs -->
+<div class="glass rounded-3xl p-7 border border-white/10">
+<div class="flex items-center gap-x-3 mb-5">
+<i class="fa-solid fa-server text-3xl text-amber-400"></i>
+<div class="font-semibold text-xl">Backend &amp; APIs</div>
+</div>
+<div class="space-y-2 text-sm">
+<div class="flex justify-between text-xs"><span>RESTful APIs &amp; Retrofit</span><span class="text-emerald-400">Expert</span></div>
+<div class="flex justify-between text-xs"><span>Ktor + Spring Boot</span><span class="text-emerald-400">Advanced</span></div>
+<div class="flex justify-between text-xs"><span>Firebase (Auth, Firestore, FCM)</span><span class="text-emerald-400">Advanced</span></div>
+</div>
+</div>
+<!-- Tools & Architecture -->
+<div class="glass rounded-3xl p-7 border border-white/10">
+<div class="flex items-center gap-x-3 mb-5">
+<i class="fa-solid fa-tools text-3xl text-violet-400"></i>
+<div class="font-semibold text-xl">Architecture &amp; Tools</div>
+</div>
+<div class="space-y-2 text-sm">
+<div class="flex justify-between text-xs"><span>Clean Architecture</span><span class="text-emerald-400">Expert</span></div>
+<div class="flex justify-between text-xs"><span>CI/CD • Fastlane • GitHub Actions</span><span class="text-emerald-400">Advanced</span></div>
+<div class="flex justify-between text-xs"><span>Play Store &amp; App Store Deployment</span><span class="text-emerald-400">Expert</span></div>
+</div>
+</div>
+</div>
+<!-- Additional skills -->
+<div class="mt-6 flex flex-wrap gap-2 justify-center">
+<span class="px-4 py-1.5 text-xs rounded-3xl bg-white/5 border border-white/10">Google Maps SDK</span>
+<span class="px-4 py-1.5 text-xs rounded-3xl bg-white/5 border border-white/10">Google ML Kit</span>
+<span class="px-4 py-1.5 text-xs rounded-3xl bg-white/5 border border-white/10">Razorpay &amp; Payment Gateways</span>
+<span class="px-4 py-1.5 text-xs rounded-3xl bg-white/5 border border-white/10">Bluetooth SDK Integration</span>
+<span class="px-4 py-1.5 text-xs rounded-3xl bg-white/5 border border-white/10">Modular Code &amp; Testing</span>
+<span class="px-4 py-1.5 text-xs rounded-3xl bg-white/5 border border-white/10">Spring WebFlux</span><span class="px-4 py-1.5 text-xs rounded-3xl bg-white/5 border border-white/10">PostgreSQL</span><span class="px-4 py-1.5 text-xs rounded-3xl bg-white/5 border border-white/10">MySQL</span><span class="px-4 py-1.5 text-xs rounded-3xl bg-white/5 border border-white/10">SQLite / Room</span><span class="px-4 py-1.5 text-xs rounded-3xl bg-white/5 border border-white/10">Docker Compose</span><span class="px-4 py-1.5 text-xs rounded-3xl bg-white/5 border border-white/10">Ubuntu Linux</span><span class="px-4 py-1.5 text-xs rounded-3xl bg-white/5 border border-white/10">Google Play Billing</span><span class="px-4 py-1.5 text-xs rounded-3xl bg-white/5 border border-white/10">Firebase Authentication</span><span class="px-4 py-1.5 text-xs rounded-3xl bg-white/5 border border-white/10">Aadhaar OTP / Biometrics</span><span class="px-4 py-1.5 text-xs rounded-3xl bg-white/5 border border-white/10">BillDesk / ICICI</span><span class="px-4 py-1.5 text-xs rounded-3xl bg-white/5 border border-white/10">Git / Gradle</span></div>
+</div>
+</section>
+<!-- AWARDS -->
+<section class="max-w-screen-2xl mx-auto px-8 py-20 border-t border-white/10" id="awards">
+<div class="max-w-screen-xl mx-auto">
+<div class="text-center mb-12">
+<div class="text-indigo-400 tracking-[3px] text-xs font-semibold mb-3">RECOGNITION</div>
+<h2 class="text-5xl font-semibold tracking-tighter">Awards &amp; Achievements</h2>
+</div>
+<div class="grid md:grid-cols-2 gap-6 max-w-4xl mx-auto">
+<div class="glass rounded-3xl p-8 border border-white/10 modern-card">
+<div class="flex items-start gap-x-4">
+<div class="text-5xl text-amber-400 mt-1">
+<i class="fa-solid fa-medal"></i>
+</div>
+<div class="flex-1">
+<div class="font-semibold text-2xl tracking-tight">SKOCH Order of Merit</div>
+<div class="text-emerald-400 font-medium">2024</div>
+<p class="mt-4 text-slate-300">Project recognition received by the <span class="font-medium text-white">TS e-Mining Project</span> — a landmark digital transformation initiative.</p>
+</div>
+</div>
+</div>
+<div class="glass rounded-3xl p-8 border border-white/10 modern-card">
+<div class="flex items-start gap-x-4">
+<div class="text-5xl text-sky-400 mt-1">
+<i class="fa-solid fa-tachometer-alt"></i>
+</div>
+<div class="flex-1">
+<div class="font-semibold text-2xl tracking-tight">Digital Transformation Excellence Award</div>
+<div class="text-emerald-400 font-medium">2024</div>
+<p class="mt-4 text-slate-300">Recognition for the TS e-Mining project, on which I worked as a core developer.</p>
+</div>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- CONTACT -->
+<section class="max-w-screen-xl mx-auto px-8 py-12 border-t border-white/10" id="education"><h2 class="text-3xl font-semibold mb-3">Education</h2><p class="text-slate-200">B.Tech, Information Technology</p><p class="text-slate-400">Vaageswari College of Engineering (JNTU-H) | 2009 – 2013</p></section><section class="max-w-screen-2xl mx-auto px-8 py-20 border-t border-white/10 bg-slate-900" id="contact">
+<div class="max-w-2xl mx-auto text-center">
+<div class="text-indigo-400 tracking-[3px] text-xs font-semibold mb-3">LET'S BUILD SOMETHING GREAT</div>
+<h2 class="text-6xl font-semibold tracking-tighter mb-4">Ready to collaborate?</h2>
+<p class="text-xl text-slate-300 max-w-md mx-auto">I'm currently open to Senior Mobile Engineering roles, architecture consulting, and impactful projects.</p>
+<div class="mt-10 flex flex-col sm:flex-row items-center justify-center gap-4">
+<a class="group flex-1 sm:flex-none inline-flex items-center justify-center gap-x-3 bg-white hover:bg-slate-100 transition-all text-slate-950 font-semibold px-10 h-14 rounded-3xl" href="mailto:rakeshraparthi8@gmail.com">
+<i class="fa-solid fa-paper-plane"></i>
+<span>Send an Email</span>
+</a>
+<a class="flex-1 sm:flex-none inline-flex items-center justify-center gap-x-3 border border-white/30 hover:bg-white/5 transition-all px-8 h-14 rounded-3xl font-medium" href="https://www.linkedin.com/in/rakesh-raparthi-a18334231" rel="noopener noreferrer" target="_blank">
+<i class="fa-brands fa-linkedin"></i>
+<span>Connect on LinkedIn</span>
+</a>
+</div>
+<div class="mt-12 pt-8 border-t border-white/10 flex flex-wrap justify-center gap-x-8 gap-y-4 text-sm">
+<a class="flex items-center gap-x-2 text-slate-300 hover:text-white transition-colors" href="tel:+916300154453">
+<i class="fa-solid fa-phone text-indigo-400"></i>
+<span>+91 63001 54453</span>
+</a>
+<a class="flex items-center gap-x-2 text-slate-300 hover:text-white transition-colors" href="mailto:rakeshraparthi8@gmail.com">
+<i class="fa-solid fa-envelope text-indigo-400"></i>
+<span>rakeshraparthi8@gmail.com</span>
+</a>
+<span class="flex items-center gap-x-2 text-slate-300">
+<i class="fa-solid fa-map-marker-alt text-indigo-400"></i>
+<span>Hyderabad, India</span>
+</span>
+</div>
+</div>
+</section>
+<!-- FOOTER -->
+<footer class="border-t border-white/10 py-8 px-8 text-center text-xs text-slate-500">
+<div class="max-w-screen-2xl mx-auto flex flex-col md:flex-row items-center justify-between gap-y-3">
+<div>© 2026 Rakesh Raparthi. Crafted with precision.</div>
+<div class="flex items-center gap-x-5">
+<a class="hover:text-slate-300 transition-colors" href="https://www.linkedin.com/in/rakesh-raparthi-a18334231" rel="noopener noreferrer" target="_blank">LinkedIn</a>
+<span class="text-white/20">•</span>
+<span>Flutter • Kotlin • Clean Architecture</span>
+</div>
+</div>
+</footer>
+<script>
         function initializeTailwind() {
             document.documentElement.style.setProperty('--accent', '#6366f1');
         }
@@ -679,7 +621,7 @@
             });
 
             const navLinks = document.querySelectorAll('.nav-link');
-            const sections = ['about', 'experience', 'projects', 'skills', 'awards'];
+            const sections = ['about', 'experience', 'projects', 'apps', 'skills', 'awards'];
             
             window.addEventListener('scroll', () => {
                 let current = '';
